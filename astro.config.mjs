@@ -6,7 +6,7 @@ export default defineConfig({
 		locales: ["uk", "en"],
 		defaultLocale: "uk",
 	},
-	site: "https://www.my-site.dev",
+	site: "https://martyniuk.vercel.app",
 	redirects: {
 		"/uk": "/",
 	},
