@@ -88,19 +88,43 @@ const { targetUrl, currentPage } = linkbuilder(currentLang, Astro.url.pathname);
 </header>
 
 <style>
+    header{
+        position: sticky;
+        top: 0;
+        z-index: 99;
+        background-color: rgba(0, 0, 0, 0.91);
+        padding: 40px 0;
+        @media all and (max-width: 960px){
+            padding: 20px 0;
+            background-color: rgba(0, 0, 0, 0.85);
+        }
+        @media all and (max-width: 500px){
+            padding: 15px 0;
+        }
+        --display: block;
+        &::after{
+            content: "";
+            display: var(--display);
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            max-width: 1360px;
+            aspect-ratio: 1360 / 40;
+            background-color: black;
+            clip-path: url("/src/assets/menuClip.svg#menuClip");
+        }
+    }
     .container{
         width: 100%;
         max-width: 1360px;
-        margin: 0 auto 40px;
+        margin: 0 auto;
         display: flex;
         align-items: center;
         justify-content: space-between;
-        @media all and (max-width: 960px){
-            margin-bottom: 20px;
-        }
         @media all and (max-width: 500px){
             align-items: flex-end;
-            margin-bottom: 15px;
         }
     }
     .title{
@@ -281,14 +305,29 @@ const { targetUrl, currentPage } = linkbuilder(currentLang, Astro.url.pathname);
             list-style: none;
             display: flex;
             align-items: center;
-            gap: 10px;
+            & :first-child > a{
+                padding: 0 10px 0 0;
+            }
+            & :last-child > a{
+                padding: 0 0 0 10px;
+            }
             @media all and (max-width: 400px){
-                gap: 8px;
+                & :first-child > a{
+                    padding: 0 8px 0 0;
+                }
+                & :last-child > a{
+                    padding: 0 0 0 8px;
+                }
             }
         }
         a{
             color: inherit;
             text-decoration: none;
+            display: inline-block;
+            transition: all 0.4s;
+            &:hover{
+                transform: scale(1.2) translateY(-0.5px);
+            }
         }
         span{
             vertical-align: text-top;
@@ -360,4 +399,44 @@ const { targetUrl, currentPage } = linkbuilder(currentLang, Astro.url.pathname);
             history.replaceState(null, "", "#contact");
         }
     });
+
+    const header = document.querySelector("header")!;
+    const hero = document.querySelector(".hero")!;
+    
+    const heroBottom = hero.getBoundingClientRect().bottom + window.scrollY || 200;
+    const headerHeight = parseInt(getComputedStyle(header).height);
+
+    let lastScroll = 0;
+
+    document.addEventListener("scroll", () => {
+
+        const currentScroll = window.scrollY;
+
+        const headerTop = Math.abs(header.getBoundingClientRect().top);
+
+        if (currentScroll > lastScroll) {
+            header.style.setProperty("--display", "none");
+            if(currentScroll < heroBottom){
+                header.style.transition = "none";
+                header.style.transform = headerTop < headerHeight ? `translateY(-${currentScroll}px)` : `translateY(-100%)`;
+            }
+            else{
+                header.style.transition = "transform 0.4s";
+                header.style.transform = `translateY(-100%)`;
+            }
+        }
+        else{
+            if(currentScroll < heroBottom){
+                header.style.transform = `translateY(-${currentScroll}px)`;
+                header.style.transition = currentScroll < (headerHeight * 2) ? "none" : "transform 0.4s";
+            }
+            else{
+                header.style.setProperty("--display", "block");
+                header.style.transform = `translateY(0)`;
+            }
+        }
+
+        lastScroll = currentScroll;
+    });
+    
 </script>

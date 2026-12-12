@@ -1,15 +1,30 @@
 ---
+import { Image } from 'astro:assets';
+
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectHero from "../../components/ProjectHero.astro";
+import ProjectFooter from '../../components/ProjectFooter.astro';
+
+import heroImage from "../../assets/images/displays/displays-hero.jpg";
+const heroTitle = ["у центрі уваги", "дизайн торгових", "дисплеїв"];
+const heroDate = "2017—2019";
+const heroDescription = ["креативна концепція", "дизайн торгових дисплеїв", "просторовий дизайн", "3D-візуалізація"];
+
+const footerTitle = "у центрі уваги";
+const footerSubtitle = ["дизайн торгових дисплеїв", "2017 — 2019"];
+const footerDescription = heroDescription;
+
+const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/displays/*.{jpg,png}", { eager: true, import: 'default' });
 ---
 
 <BaseLayout
-    title="About"
-    description="Alex Martyniuk is a Ukrainian designer and art director specializing in brand identity, visual systems, and spatial design. With a keen eye for detail and a passion for creating meaningful experiences, Alex helps brands connect with their audiences through thoughtful design solutions."
+    title="Дисплеї"
+    description="Концептуальний дизайн торговельних дисплеїв і брендованих просторів. Креативні концепції, просторові рішення та 3D-візуалізація ."
     og={{
-        title: "Alex Martyniuk - Designer & Art Director",
-        image: "https://example.com/og-image.jpg",
-        video: "../assets/main_video.mp4",
+        title: "Створено, щоб привертати увагу — Retail Design | Алекс Мартинюк",
+        image: new URL("/images/displays.jpg", Astro.url).href,
     }}
 >
-    <h1>Дісплеї</h1>
+    <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
+    <ProjectFooter title={footerTitle}, subtitle={footerSubtitle} description={footerDescription}/>
 </BaseLayout>

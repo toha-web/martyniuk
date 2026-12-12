@@ -18,11 +18,11 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
 ---
 
 <BaseLayout
-    title="Accord Bank"
-    description="Alex Martyniuk is a Ukrainian designer and art director specializing in brand identity, visual systems, and spatial design. With a keen eye for detail and a passion for creating meaningful experiences, Alex helps brands connect with their audiences through thoughtful design solutions."
+    title="Accordbank"
+    description="An evolving visual identity for Accordbank, connecting brand communication, campaigns, digital design, print, and branded environments."
     og={{
-        title: "Alex Martyniuk - Designer & Art Director",
-        image: "https://example.com/og-image.jpg",
+        title: "Accordbank — Brand & Visual System | Alex Martyniuk",
+        image: new URL("/images/accord.jpg", Astro.url).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
@@ -358,13 +358,11 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
         font-size: 16px;
         font-weight: 300;
         line-height: 1.2;
-        /* min-width: 160px; */
         @media all and (max-width: 960px){
             font-size: 14px;
         }
         @media all and (max-width: 768px){
             font-size: 12px;
-            /* min-width: 90px; */
         }
         @media all and (max-width: 600px){
             font-size: 10px;
@@ -557,6 +555,9 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
             }
             .logo-ukr-bg-image{
                 grid-row-start: 3;
+            }
+            .part-tags{
+                min-width: 100px;
             }
         }
         @media all and (max-width: 400px){
@@ -1072,6 +1073,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
             .part-tags{
                 grid-row: 16 / span 3;
                 grid-column: 16 / span 10;
+                min-width: 110px;
             }
         }
         @media all and (max-width: 390px){

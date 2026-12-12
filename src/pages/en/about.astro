@@ -16,10 +16,10 @@ const textRight = ["type", "image", "motion"];
 
 <BaseLayout
     title="About me"
-    description="Alex Martyniuk is a Ukrainian designer and art director specializing in brand identity, visual systems, and spatial design. With a keen eye for detail and a passion for creating meaningful experiences, Alex helps brands connect with their audiences through thoughtful design solutions."
+    description="Discover my creative approach, professional background, and perspective on building meaningful visual experiences."
     og={{
-        title: "Alex Martyniuk - Designer & Art Director",
-        image: "https://example.com/og-image.jpg",
+        title: "About Alex Martyniuk — Designer & Creative Thinker",
+        image: new URL("/images/about.jpg", Astro.url).href,
     }}
 >
     <PageHero media={video} slogan={slogan} textLeft={textLeft} textRight={textRight} />

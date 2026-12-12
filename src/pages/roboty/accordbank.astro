@@ -19,10 +19,10 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
 
 <BaseLayout
     title="Акордбанк"
-    description="Alex Martyniuk is a Ukrainian designer and art director specializing in brand identity, visual systems, and spatial design. With a keen eye for detail and a passion for creating meaningful experiences, Alex helps brands connect with their audiences through thoughtful design solutions."
+    description="Розвиток візуальної айдентики Акордбанку: від бренд-комунікацій і рекламних кампаній до цифрового дизайну, поліграфії та оформлення просторів."
     og={{
-        title: "Alex Martyniuk - Designer & Art Director",
-        image: "https://example.com/og-image.jpg",
+        title: "Акордбанк — Айдентика та візуальна система | Алекс Мартинюк",
+        image: new URL("/images/accord.jpg", Astro.url).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
@@ -32,7 +32,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
             <div class="part-description-block">
                 <div class="part-title">відправна точка</div>
                 <div class="part-subtitle">більше, ніж логотип</div>
-                <div class="part-description">Початковою точкою став логотип без цілісної системи. Моєю задачею було створити навколо нього єдину візуальну мову та поширити її на комунікацію, простір, digital і повӁякденні носії</div>
+                <div class="part-description">Початковою точкою став логотип без цілісної системи. Моєю задачею було створити навколо нього єдину візуальну мову та поширити її на комунікацію, простір, digital і повсякденні носії</div>
             </div>
             <div class="part-image logo-ukr-image">
                 <Image src={projectImages["/src/assets/images/accord/accord-logo-ukr.png"]} alt="Project description image" />
@@ -356,13 +356,11 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
         font-size: 16px;
         font-weight: 300;
         line-height: 1.2;
-        /* min-width: 160px; */
         @media all and (max-width: 960px){
             font-size: 14px;
         }
         @media all and (max-width: 768px){
             font-size: 12px;
-            /* min-width: 90px; */
         }
         @media all and (max-width: 600px){
             font-size: 10px;
@@ -546,6 +544,9 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
             }
             .logo-ukr-bg-image{
                 grid-row-start: 3;
+            }
+            .part-tags{
+                min-width: 100px;
             }
         }
         @media all and (max-width: 400px){
@@ -1078,6 +1079,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
             .part-tags{
                 grid-row: 16 / span 3;
                 grid-column: 16 / span 10;
+                min-width: 110px;
             }
         }
         @media all and (max-width: 390px){

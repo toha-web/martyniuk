@@ -4,6 +4,7 @@ dist/
 .astro/
 
 .vscode/
+source/
 
 # dependencies
 node_modules/

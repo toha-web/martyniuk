@@ -27,7 +27,7 @@ else if(currentLang === "en"){
         <link rel="alternate" hreflang={currentLang} href={absCurrentUrl} />
         <link rel="alternate" hreflang={targetLang} href={absAlterUrl} />
         <link rel="alternate" hreflang="x-default" href={xDefault} />
-		<meta name="viewport" content="width=device-width", initial-scale=1.0″ />
+		<meta name="viewport" content="width=device-width" initial-scale="1.0" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -46,6 +46,11 @@ else if(currentLang === "en"){
         <meta property="og:locale:alternate" content={og.localeAlternate} />
         <meta property="og:type" content="website">
         <meta property="og:site_name" content="Alex Martyniuk">
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={og.title} />
+        <meta name="twitter:description" content={description} />
+        <meta name="twitter:image" content={og.image} />
 
 		<title>Alex Martyniuk{title && ` - ${title}`}</title>
 	</head>
@@ -69,18 +74,18 @@ else if(currentLang === "en"){
         min-height: 100vh;
         background-color: black;
         color: white;
-        padding: 40px;
+        padding: 0 40px 40px;
         @media all and (max-width: 960px){
-            padding: 20px 30px;
+            padding: 0 30px 20px;
         }
         @media all and (max-width: 650px){
-            padding: 15px 20px;
+            padding: 0 20px 15px;
         }
         @media all and (max-width: 500px){
-            padding: 10px 15px;
+            padding: 0 15px 10px;
         }
         @media all and (max-width: 400px){
-            padding: 10px;
+            padding: 0 10px 10px;
         }
     }
 

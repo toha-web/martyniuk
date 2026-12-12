@@ -19,10 +19,10 @@ const textRight = ["think", "explore", "create", "repeat"];
 
 <BaseLayout
     title="My works"
-    description="Alex Martyniuk is a Ukrainian designer and art director specializing in brand identity, visual systems, and spatial design. With a keen eye for detail and a passion for creating meaningful experiences, Alex helps brands connect with their audiences through thoughtful design solutions."
+    description="A selection of creative projects across brand identity, digital design, editorial, and visual communication. From concept to execution."
     og={{
-        title: "Alex Martyniuk - Designer & Art Director",
-        image: "https://example.com/og-image.jpg",
+        title: "Selected Work — Ideas Made Visible | Alex Martyniuk",
+        image: new URL("/images/work.jpg", Astro.url).href,
     }}
 >
     <PageHero media={video} slogan={slogan} textLeft={textLeft} textRight={textRight} />
@@ -129,9 +129,9 @@ const textRight = ["think", "explore", "create", "repeat"];
         <div class="work-print">
             <div class="work-description">
                 <div class="work-title">
-                    <a href="/en/work/print" class="with-arrow">Editorial&nbsp;&&nbsp;publication design</a>
+                    <a href="/en/work/print" class="with-arrow">Editorial&nbsp;& publication&nbsp;design</a>
                 </div>
-                <div class="work-subtitle">selected works | 2015—2021</div>
+                <div class="work-subtitle">selected works | 2015-2021</div>
                 <div class="work-tags">
                     creative concept<br />
                     art direction<br />
@@ -567,7 +567,22 @@ const textRight = ["think", "explore", "create", "repeat"];
         .work-title > a{
             width: min-content;
             gap: 40px;
-            --arrow-offset-y: 5px;
+            --arrow-offset-y: 28px;
+            @media all and (max-width: 1300px){
+                --arrow-offset-y: 25px;
+            }
+            @media all and (max-width: 1200px){
+                --arrow-offset-y: 20px;
+            }
+            @media all and (max-width: 768px){
+                --arrow-offset-y: 22px;
+            }
+            @media all and (max-width: 450px){
+                --arrow-offset-y: 18px;
+            }
+            @media all and (max-width: 400px){
+                --arrow-offset-y: 16px;
+            }
         }
         .work-image{
             grid-row: 64 / span 8;

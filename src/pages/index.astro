@@ -14,13 +14,13 @@ const textLeft = ["думати", "формувати", "вдосконалюв�
 const textRight = ["айдентика", "система", "досвід", "бренди"];
 ---
 
-<!-- title, description, og:title, og:image -->
+<!--  Astro.url).href ->  Astro.site).href -->
 
 <BaseLayout
-    description="Alex Martyniuk is a Ukrainian designer and art director specializing in brand identity, visual systems, and spatial design. With a keen eye for detail and a passion for creating meaningful experiences, Alex helps brands connect with their audiences through thoughtful design solutions."
+    description="Ідеї, що набули форми. Портфоліо проєктів із брендингу, цифрового дизайну, артдирекшну та візуальних комунікацій."
     og={{
-        title: "Alex Martyniuk - Designer & Art Director",
-        image: "https://example.com/og-image.jpg",
+        title: "Алекс Мартинюк — Senior Brand & Visual Designer",
+        image: new URL("/images/main.jpg", Astro.url).href,
     }}
 >
     <PageHero media={video} slogan={slogan} textLeft={textLeft} textRight={textRight} />

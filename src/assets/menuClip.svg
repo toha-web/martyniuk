@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1360 40">
+  <clipPath id="menuClip" clipPathUnits="objectBoundingBox">
+    <path
+      transform="scale(0.0007352941 0.025)"
+      d="M1360 0 H794.444
+         C783.571 0 774.725 8.676 774.451 19.483
+         L774.438 20.517
+         C774.164 31.324 765.317 40 754.444 40
+         H605.556
+         C594.683 40 585.836 31.324 585.562 20.517
+         L585.549 19.483
+         C585.275 8.676 576.429 0 565.556 0
+         H0 Z"
+    />
+  </clipPath>
+</svg>

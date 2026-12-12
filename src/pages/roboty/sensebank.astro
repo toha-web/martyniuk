@@ -1,15 +1,2227 @@
 ---
+import { Image } from 'astro:assets';
+
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectHero from "../../components/ProjectHero.astro";
+import ProjectFooter from '../../components/ProjectFooter.astro';
+
+import heroImage from "../../assets/images/sense/sense-hero.jpg";
+const heroTitle = ["sense bank", "формуючи досвід", "співробітників"];
+const heroDate = "2021 — 2024";
+const heroDescription = ["комунікація для 4 000+ співробітників"];
+
+const footerTitle = "sense bank";
+const footerSubtitle = ["комунікація для 4 000+ співробітників", "2021 — 2024"];
+const footerDescription = ["креативні концепції", "візуальні системи", "кампанії", "ілюстрація", "digital", "друк", "мерч", "події"];
+
+const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/sense/*.{jpg,png}", { eager: true, import: 'default' });
+const achievementsImages = import.meta.glob<ImageMetadata>("/src/assets/images/sense/achievements/*.{jpg,png}", { eager: true, import: 'default' });
 ---
 
 <BaseLayout
-    title="About"
-    description="Alex Martyniuk is a Ukrainian designer and art director specializing in brand identity, visual systems, and spatial design. With a keen eye for detail and a passion for creating meaningful experiences, Alex helps brands connect with their audiences through thoughtful design solutions."
+    title="Sense Bank"
+    description="Сучасний погляд на банківський дизайн: виразні бренд-комунікації, креативні візуальні рішення та поєднання айдентики з цифровими й фізичними форматами."
     og={{
-        title: "Alex Martyniuk - Designer & Art Director",
-        image: "https://example.com/og-image.jpg",
-        video: "../assets/main_video.mp4",
+        title: "Sense Bank — Брендинг і візуальні комунікації | Алекс Мартинюк",
+        image: new URL("/images/sense.jpg", Astro.url).href,
     }}
 >
-    <h1>Сенс Банк</h1>
+    <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
+    <div class="project-parts">
+        <div class="project-part starting-point">
+           <div class="part-description years-description">3,5 роки я була єдиною дизайнеркою в команді внутрішніх комунікацій Sense Bank із п’яти людей</div>
+            <div class="ambasador-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/1-ambasador.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    події<br />
+                    візуальна комунікація<br />
+                    підтримка кампаній
+                </div>
+            </div>
+            <div class="part-image bottle-image">
+                <Image src={projectImages["/src/assets/images/sense/1-bottle.jpg"]} alt="Project description image" />
+            </div>
+            <div class="handbook-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/1-handbook.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    мерч<br />
+                    концепція та дизайн<br />
+                    виробництво
+                </div>
+            </div>
+            <div class="part-description work-description">Моя робота виходила за межі візуального дизайну. Я брала участь у брейнштормах, розробляла концепції, назви кампаній і тексти — перетворюючи внутрішні ініціативи на комунікацію, що привертала увагу та залучала співробітників</div>
+            <div class="part-description communication-description">Я створювала візуальну комунікацію для digital і фізичних носіїв — від внутрішніх кампаній і корпоративних каналів до подій, мерчу та друку</div>
+        </div>
+        <div class="project-part stats">
+            <div class="stats-column left-column">
+                <div class="stats-data">
+                    <div class="stats-count">4,000+</div>
+                    <div class="stats-description">співробітників</div>
+                </div>
+                <div class="stats-data">
+                    <div class="stats-description">до</div>
+                    <div class="stats-count">150%</div>
+                    <div class="stats-description">від цільових KPI</div>
+                </div>
+            </div>
+            <div class="stats-column right-column">
+                <div class="stats-data">
+                    <div class="stats-count">60–80%</div>
+                    <div class="stats-description">залученості</div>
+                </div>
+                <div class="stats-data">
+                    <div class="stats-description">моя роль</div>
+                    <div class="stats-subdescription">дизайнерка бренду та<br />внутрішніх комунікацій</div>
+                    <div class="stats-tags-block">
+                        <div class="stats-tags">
+                            креативні концепції<br />
+                            візуальні системи<br />
+                            неймінг<br />
+                            копірайтинг<br />
+                            дизайн кампаній
+                        </div>
+                        <div class="stats-tags">
+                            digital-контент<br />
+                            корпоративний сайт<br />
+                            події<br />
+                            мерч<br />
+                            друк
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="project-part donor-day">
+            <div class="part-selected">обрані проєкти</div>
+            <div class="part-description-block">
+                <div class="part-title">день донора</div>
+                <div class="part-subtitle">робити важливе —<br />просто</div>
+                <div class="part-tags">
+                    внутрішня ініціатива<br />
+                    комунікація<br />
+                    мерч
+                </div>
+                <div class="part-description">Внутрішня ініціатива з донорства крові: медичні команди приїжджали в офіс, щоб співробітники могли стати донорами протягом робочого дня</div>
+            </div>
+            <div class="part-image woman-image">
+                <Image src={projectImages["/src/assets/images/sense/2-woman.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image donor-image">
+                <Image src={projectImages["/src/assets/images/sense/2-donor.jpg"]} alt="Project description image" />
+            </div>
+            <div class="hearts-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/2-hearts.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    айдентика кампанії<br />
+                    у фізичних точках<br />
+                    контакту
+                </div>
+            </div>
+            <div class="man-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/2-man.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    від комунікації<br />
+                    до участі
+                </div>
+            </div>
+            <div class="part-description">Я перетворила ініціативу на цілісну систему візуальної комунікації — від матеріалів кампанії та мерчу до оформлення простору — і разом із командою працювала над реалізацією події</div>
+        </div>
+        <div class="project-part voice-change">
+            <div class="part-description-block">
+                <div class="part-title">ти голос змін</div>
+                <div class="part-subtitle">кампанія зворотного зв’язку</div>
+                <div class="part-tags">
+                    візуальна концепція<br />
+                    айдентика кампанії<br />
+                    digital-комунікація
+                </div>
+                <div class="part-description">Опитування співробітників, створене для виявлення проблем у робочих процесах та оцінки лояльності й залученості</div>
+            </div>
+            <div class="voice-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/3-voice.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    від корпоративного<br />
+                    опитування до живої розмови
+                </div>
+            </div>
+            <div class="part-description">Я створила яскраву, орієнтовану на людей візуальну концепцію, щоб зробити корпоративне опитування менш формальним і заохотити співробітників говорити відкрито</div>
+            <div class="heart-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/3-heart.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    емоції замість<br />
+                    формальності
+                </div>
+            </div>
+            <div class="eye-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/3-eye.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    візуальна мова,<br />
+                    побудована на<br />
+                    відкритості
+                </div>
+            </div>
+        </div>
+        <div class="project-part make-achievement">
+            <div class="part-description-block">
+                <div class="part-title">є сенс досягати</div>
+                <div class="part-subtitle">управління ефективністю</div>
+                <div class="part-tags">
+                    візуальна концепція<br />
+                    айдентика кампанії<br />
+                    digital-комунікація
+                </div>
+                <div class="part-description">Внутрішня кампанія, що переосмислює управління ефективністю через особистий розвиток, амбіції та досягнення — замість чергового формального HR-процесу</div>
+            </div>
+            <div class="result-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/4-result.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    від процесу<br />
+                    до прогресу
+                </div>
+            </div>
+            <div class="achieve-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/4-achieve.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    робимо<br />
+                    результат<br />
+                    особистим
+                </div>
+            </div>
+            <div class="part-description">Я розробила візуальну концепцію та перенесла її в комунікацію кампанії на digital-носіях</div>
+        </div>
+        <div class="project-part makes-sense">
+            <div class="part-description-block">
+                <div class="part-title">має сенс</div>
+                <div class="part-subtitle">емоційний рівень бренду роботодавця</div>
+                <div class="part-tags">
+                    креативна концепція<br />
+                    артдирекшн<br />
+                    копірайтинг<br />
+                    дизайн кампанії
+                </div>
+                <div class="part-description">Іміджева серія, побудована на простих людських емоціях і повсякденних моментах — родині, підтримці, командній роботі, маленьких радощах і гуморі</div>
+            </div>
+            <div class="woman-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/5-woman.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    гнучка<br />
+                    візуальна мова
+                </div>
+            </div>
+            <div class="dog-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/5-dog.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    емоція як<br />
+                    комунікація
+                </div>
+            </div>
+            <div class="part-image flowers-image">
+                <Image src={projectImages["/src/assets/images/sense/5-flowers.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-description">Я розробила візуальну мову та тексти серії, створивши гнучкий формат для емоційних, соціальних та іронічних повідомлень зі збереженням єдиної впізнаваної стилістики</div>
+            <div class="family-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/5-family.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    одна ідея —<br />
+                    різні настрої
+                </div>
+            </div>
+        </div>
+        <div class="project-part the-best">
+            <div class="part-description-block">
+                <div class="part-title">кращі з кращих</div>
+                <div class="part-subtitle">робимо визнання помітним</div>
+                <div class="part-tags">
+                    концепція кампанії<br />
+                    візуальна комунікація<br />
+                    дизайн мерчу<br />
+                    досвід співробітників
+                </div>
+                <div class="part-description">Щоквартальна програма визнання найкращих командних проєктів банку. Співробітники голосували за переможців, які отримували бонуси та брендований мерч. Наприкінці року найкраща команда отримувала тижневу подорож за кордон</div>
+            </div>
+            <div class="victory-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/6-victory.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    визнання стає<br />
+                    видимим
+                </div>
+            </div>
+            <div class="best-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/6-best.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    від досягнення<br />
+                    до статусу
+                </div>
+            </div>
+            <div class="stairs-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/6-stairs.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    відчутна<br />
+                    винагорода
+                </div>
+            </div>
+            <div class="part-description">Я формувала візуальну комунікацію кампанії, дизайн мерчу та ключових точок контакту, а разом із командою працювала над супровідними активностями — перетворюючи визнання на помітну й бажану частину корпоративної культури</div>
+            <div class="part-image bottle-image">
+                <Image src={projectImages["/src/assets/images/sense/6-bottle.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image legs-image">
+                <Image src={projectImages["/src/assets/images/sense/6-legs.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image powerbank-image">
+                <Image src={projectImages["/src/assets/images/sense/6-powerbank.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image bag-image">
+                <Image src={projectImages["/src/assets/images/sense/6-bag.jpg"]} alt="Project description image" />
+            </div>
+        </div>
+        <div class="project-part likes">
+            <div class="part-description-block">
+                <div class="part-title">likes</div>
+                <div class="part-subtitle">перетворюючи визнання на систему</div>
+                <div class="part-tags">
+                    система ілюстрацій<br />
+                    дизайн бейджів<br />
+                    дизайн мерчу<br />
+                    досвід співробітників
+                </div>
+                <div class="part-description">Співробітники отримували бейджі за внесок, навички та поведінку, що відповідала цінностям банку. Разом із визнанням нараховувалися віртуальні монети, які можна було обміняти на брендований мерч — поєднуючи визнання з реальною винагородою</div>
+            </div>
+            <div class="man-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/7-man.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    від визнання до<br />
+                    винагороди
+                </div>
+            </div>
+            <div class="part-image likes-image">
+                <Image src={projectImages["/src/assets/images/sense/7-likes.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-description">Я створила масштабовану систему ілюстрацій для бейджів досягнень — достатньо гнучку для різних команд, навичок і типів визнання та водночас візуально цілісну</div>
+            <div class="part-image woman-image">
+                <Image src={projectImages["/src/assets/images/sense/7-woman.jpg"]} alt="Project description image" />
+            </div>
+        </div>
+        <div class="project-part achievements">
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/1.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/2.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/3.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/4.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/5.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/6.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/7.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/8.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/9.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/10.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/11.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/12.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/13.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <div class="part-tags">
+                    візуальна<br />
+                    система,<br />
+                    створена для<br />
+                    масштабування
+                </div>
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/14.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/15.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/16.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/17.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/18.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/19.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/20.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/21.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/22.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/23.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/24.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/25.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <div class="part-tags">
+                    одна мова —<br />
+                    багато<br />
+                    досягнень
+                </div>
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/26.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/27.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/28.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/29.png"]} alt="Achievement image" />
+            </div>
+            <div class="achievement">
+                <Image src={achievementsImages["/src/assets/images/sense/achievements/30.png"]} alt="Achievement image" />
+            </div>
+        </div>
+        <div class="project-part beyond-campaigns">
+            <div class="part-description-block">
+                <div class="part-title">за межами кампаній</div>
+                <div class="part-subtitle">бренд в повсякденні</div>
+                <div class="part-description">Моя роль виходила за межі окремих кампаній — охоплювала події, мерч, digital-контент і щоденні точки контакту, що формували досвід співробітників Sense Bank</div>
+            </div>
+            <div class="part-image children-image">
+                <Image src={projectImages["/src/assets/images/sense/8-children.jpg"]} alt="Project description image" />
+            </div>
+            <div class="dream-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/8-dream.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    створено для щоденного<br />
+                    використання
+                </div>
+            </div>
+            <div class="part-image run-image">
+                <Image src={projectImages["/src/assets/images/sense/8-run.jpg"]} alt="Project description image" />
+            </div>
+            <div class="together-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/8-together.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    бренд між<br />
+                    кампаніями
+                </div>
+            </div>
+            <div class="part-image woman-image">
+                <Image src={projectImages["/src/assets/images/sense/8-woman.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image team-sense-image">
+                <Image src={projectImages["/src/assets/images/sense/8-team-sense.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image winner-image">
+                <Image src={projectImages["/src/assets/images/sense/8-winner.jpg"]} alt="Project description image" />
+            </div>
+            <div class="team-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/sense/8-team.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    від бренду до<br />
+                    спільного досвіду
+                </div>
+            </div>
+            <div class="part-image bag-image">
+                <Image src={projectImages["/src/assets/images/sense/8-bag.jpg"]} alt="Project description image" />
+            </div>
+            <div class="result">
+                <div class="result-count">3.5</div>
+                <div class="result-description">роки, протягом<br />яких внутрішня<br />комунікація<br />ставала досвідом<br />співробітників</div>
+            </div>
+        </div>
+    </div>
+    <ProjectFooter title={footerTitle}, subtitle={footerSubtitle} description={footerDescription}/>
 </BaseLayout>
+
+<style>
+    .project-parts{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between; 
+        row-gap: 150px;
+        margin-bottom: 150px;
+        @media all and (max-width: 960px){
+            row-gap: 100px;
+            margin-bottom: 100px;
+        }
+        @media all and (max-width: 768px){
+            row-gap: 80px;
+            margin-bottom: 80px;
+        }
+        @media all and (max-width: 600px){
+            row-gap: 50px;
+            margin-bottom: 50px;
+        }
+    }
+    .part-description-block{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .part-title{
+        font-family: 'Science Gothic', sans-serif;
+        line-height: 1;
+        font-size: 3rem;
+        font-width: extra-condensed;
+        font-stretch: extra-condensed;
+        margin-bottom: 10px;
+        @media all and (max-width: 450px){
+            font-size: 2.5rem;
+        }
+    }
+    .part-subtitle{
+        font-family: 'Mulish', sans-serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+    }
+    .part-description{
+        font-family: 'Mulish', sans-serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+        @media all and (max-width: 850px){
+            font-size: 1.4rem;
+        }
+    }
+    .part-image{
+        width: 100%;
+        border-radius: 25px;
+        overflow: hidden;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media all and (max-width: 850px){
+            border-radius: 20px;
+        }
+        @media all and (max-width: 600px){
+            border-radius: 10px;
+        }
+    }
+    .part-tags{
+        font-family: 'Mulish', sans-serif;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 1.2;
+        @media all and (max-width: 960px){
+            font-size: 14px;
+        }
+        @media all and (max-width: 768px){
+            font-size: 12px;
+        }
+        @media all and (max-width: 600px){
+            font-size: 10px;
+        }
+    }
+    .part-description-block > .part-tags{
+        margin: 40px 0 80px;
+        @media all and (max-width: 1050px){
+            margin: 40px 0 70px;
+        }
+        @media all and (max-width: 960px){
+            margin: 30px 0 50px;
+        }
+        @media all and (max-width: 768px){
+            margin: 20px 0 40px;
+        }
+        @media all and (max-width: 600px){
+            margin: 20px 0 30px;
+        }
+    }
+
+    .project-part{
+        display: grid;
+        grid-auto-rows: clamp(20px, 3.7vw, 50px);
+    }
+
+    .starting-point{
+        grid-template-columns: repeat(18, minmax(0, 1fr));
+        .years-description{
+            grid-row: 2 / span 3;
+            grid-column: 2 / span 4;
+        }
+        .ambasador-image{
+            grid-row: 5 / span 9;
+            grid-column: 1 / span 5;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            margin-top: 20px;
+            .part-image{
+                max-width: 318px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .bottle-image{
+            grid-row: 1 / span 8;
+            grid-column: 7 / span 3;
+            max-width: 222px;
+            aspect-ratio: 222 / 396;
+            margin-left: -20px;
+        }
+        .handbook-image{
+            grid-row: 4 / span 10;
+            grid-column: 10 / span 3;
+            justify-self: center;
+            align-self: start;
+            display: flex;
+            flex-direction: column-reverse;
+            gap: 40px;
+            .part-image{
+                max-width: 192px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .work-description{
+            grid-row: 3 / span 7;
+            grid-column: 14 / -1;
+            max-width: 300px;
+        }
+        .communication-description{
+            grid-row: 11 / span 3;
+            grid-column: 7 / span 7;
+            max-width: 500px;
+        }
+
+        @media all and (max-width: 1050px){
+            .handbook-image{
+                grid-column: 10 / span 4;
+                padding: 0 20px;
+            }
+            .bottle-image{
+                margin: 0;
+            }
+            .years-description{
+                grid-column: 2 / span 5;
+                padding-right: 20px;
+            }
+            .communication-description{
+                grid-row-start: 12;
+            }
+        }
+        @media all and (max-width: 960px){
+            .ambasador-image{
+                grid-row: 6 / span 10;
+                gap: 30px;
+            }
+            .handbook-image{
+                gap: 30px;
+                .part-tags{
+                    min-width: 140px;
+                }
+            }
+            .work-description{
+                margin-left: 10px;
+            }
+        }
+        @media all and (max-width: 768px){
+            .handbook-image{
+                padding: 0 10px;
+                .part-tags{
+                    min-width: 118px;
+                }
+            }
+            .communication-description{
+                margin-top: 10px;
+            }
+        }
+        @media all and (max-width: 650px){
+            .ambasador-image,
+            .handbook-image{
+                gap: 20px;
+            }
+            .ambasador-image{
+                grid-row: 7 / span 10;
+                margin: 0;
+            }
+        }
+        @media all and (max-width: 600px){
+            .ambasador-image{
+                grid-column: 1 / span 6;
+                grid-row: 7 / span 11;
+            }
+            .bottle-image{
+                grid-column: 8 / span 4;
+            }
+            .handbook-image{
+                grid-column: 14 / span 4;
+                padding: 0;
+            }
+            .work-description{
+                grid-row: 13 / span 5;
+                grid-column: 10 / -1;
+                max-width: 200px;
+            }
+            .communication-description{
+                grid-row: 19 / span 3;
+                grid-column: 6 / -1;
+                max-width: 220px;
+                margin: 0;
+            }
+            .years-description{
+                padding: 0;
+            }
+        }
+        @media all and (max-width: 450px){
+            .ambasador-image{
+                grid-row: 8 / span 10;
+                .part-tags{
+                    min-width: 110px;
+                }
+            }
+            .years-description{
+                grid-column: 2 / span 6;
+                padding: 0;
+            }
+            .bottle-image{
+                grid-column: 9 / span 4;
+            }
+            .handbook-image{
+                grid-row-start: 3;
+                min-width: 85px;
+                .part-tags{
+                    min-width: 100px;
+                }
+            }
+            .work-description{
+                grid-row: 13 / span 6;
+                margin: 0;
+            }
+            .communication-description{
+                grid-row: 20 / span 3;
+            }
+        }
+        @media all and (max-width: 400px){
+            .bottle-image{
+                margin-left: -8px;
+            }
+            .work-description{
+                grid-column-start: 9;
+            }
+        }
+    }
+
+    .stats{
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+        gap: 30px;
+        .stats-column{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 80px;
+        }
+        .stats-tags-block{
+            display: flex;
+            gap: 80px;
+        }
+
+        .stats-count{
+            font-family: 'Science Gothic', sans-serif;
+            line-height: 1;
+            font-size: 8.125rem;
+            font-width: extra-condensed;
+            font-stretch: extra-condensed;
+            margin-bottom: 10px;
+        }
+        .stats-description{
+            font-family: 'Science Gothic', sans-serif;
+            line-height: 1;
+            font-size: 3rem;
+            font-width: extra-condensed;
+            font-stretch: extra-condensed;
+            margin-bottom: 10px;
+            @media all and (max-width: 450px){
+                font-size: 2.5rem;
+            }
+        }
+        .stats-subdescription{
+            font-family: 'Mulish', sans-serif;
+            font-size: 1.5rem;
+            line-height: 1.2;
+            margin-bottom: 40px;
+        }
+        .stats-tags{
+            font-family: 'Mulish', sans-serif;
+            font-size: 16px;
+            font-weight: 300;
+            line-height: 1.2;
+            @media all and (max-width: 960px){
+                font-size: 14px;
+            }
+            @media all and (max-width: 768px){
+                font-size: 12px;
+            }
+            @media all and (max-width: 600px){
+                font-size: 10px;
+            }
+        }
+
+        @media all and (max-width: 768px){
+            .stats-column{
+                gap: 60px;
+            }
+            .stats-subdescription{
+                margin-bottom: 30px;
+            }
+        }
+        @media all and (max-width: 650px){
+            .stats-column{
+                gap: 50px;
+            }
+            .stats-subdescription{
+                margin-bottom: 20px;
+            }
+            .stats-tags-block{
+                gap: 50px;
+            }
+        }
+        @media all and (max-width: 600px){
+            .stats-column{
+                gap: 30px;
+            }
+            .stats-count{
+                font-size: 6rem;
+            }
+        }
+        @media all and (max-width: 450px){
+            align-items: flex-start;
+            gap: 15px;
+            .stats-column{
+                gap: 15px;
+            }
+            .stats-count{
+                margin-bottom: 5px;
+                font-size: 4rem;
+            }
+            .stats-description{
+                margin-bottom: 5px;
+            }
+            .stats-subdescription{
+                margin-bottom: 10px;
+            }
+            .stats-tags-block{
+                gap: 15px;
+            }
+        }
+        @media all and (max-width: 370px){
+            justify-content: flex-end;
+            gap: 25px;
+            .stats-tags-block{
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    }
+
+    .donor-day{
+        grid-template-columns: repeat(36, minmax(0, 1fr));
+        .part-selected{
+            font-family: 'Science Gothic', sans-serif;
+            line-height: 1;
+            font-size: 4.875rem;
+            font-width: extra-condensed;
+            font-stretch: extra-condensed;
+            grid-row: 1 / span 2;
+            grid-column: 3 / span 20;
+        }
+        .part-description-block{
+            grid-column: 3 / span 10;
+            grid-row: 3 / span 10;
+            margin-top: 20px;
+        }
+        .woman-image{
+            grid-row: 5 / span 5;
+            grid-column: 13 / span 10;
+            max-width: 351px;
+            aspect-ratio: 351 / 233;
+        }
+        .donor-image{
+            grid-row: 1 / span 8;
+            grid-column: 24 / 34;
+            justify-self: end;
+            max-width: 388px;
+            aspect-ratio: 1 / 1;
+        }
+        .hearts-image{
+            grid-row: 10 / span 6;
+            grid-column: 19 / span 16;
+            display: flex;
+            align-items: flex-end;
+            gap: 40px;
+            .part-image{
+                max-width: 399px;
+                aspect-ratio: 399 / 266;
+            }
+            .part-tags{
+                min-width: 150px;
+            }
+        }
+        .man-image{
+            grid-row: 14 / span 7;
+            grid-column: 7 / span 9;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 327px;
+                aspect-ratio: 327 / 218;
+            }
+        }
+        & > .part-description{
+            grid-row: 18 / span 3;
+            grid-column: 19 / span 13;
+        }
+
+        @media all and (max-width: 1050px){
+            .man-image{
+                grid-row-start: 15;
+            }
+            .hearts-image{
+                grid-column: 19 / -1;
+            }
+            & > .part-description{
+                grid-column: 19 / -1;
+                max-width: 350px;
+            }
+        }
+        @media all and (max-width: 960px){
+            .man-image,
+            .hearts-image{
+                gap: 30px;
+            }
+            .part-description-block{
+                grid-column: 3 / span 15;
+                max-width: 250px;
+            }
+            .hearts-image{
+                .part-tags{
+                    min-width: 135px;
+                }
+            }
+        }
+        @media all and (max-width: 850px){
+            .part-description-block{
+                grid-row: 4 / span 11;
+                margin: 0;
+            }
+            .man-image{
+                grid-row-start: 16;
+                margin-top: 15px;
+            }
+            .woman-image{
+                margin-left: 10px;
+            }
+        }
+        @media all and (max-width: 768px){
+            .donor-image{
+                grid-column: 27 / -1;
+            }
+            .woman-image{
+                grid-column: 15 / span 10;
+                margin: 0;
+            }
+            .part-selected{
+                grid-column: 3 / span 23;
+            }
+            .hearts-image{
+                .part-tags{
+                    min-width: 115px;
+                }
+            }
+            .man-image{
+                margin-top: 0px;
+            }
+        }
+        @media all and (max-width: 650px){
+            .man-image,
+            .hearts-image{
+                gap: 20px;
+            }
+            .man-image{
+                margin-top: 10px;
+            }
+        }
+        @media all and (max-width: 600px){
+            .part-selected{
+                font-size: 4.25rem;
+            }
+            .hearts-image{
+                .part-tags{
+                    min-width: 95px;
+                }
+            }
+            .man-image{
+                margin-top: 0px;
+            }
+        }
+        @media all and (max-width: 450px){
+            .part-selected{
+                font-size: 3.25rem;
+            }
+            .part-description-block{
+                grid-row: 3 / span 11;
+            }
+            .woman-image{
+                grid-row: 6 / span 4;
+                grid-column: 16 / span 10;
+            }
+            .donor-image{
+                grid-column-start: 28;
+            }
+            .hearts-image{
+                flex-direction: column-reverse;
+                grid-row: 8 / span 8;
+                grid-column: 24 / span 12;
+            }
+            .man-image{
+                grid-row: span 7 / 22;
+                grid-column: 5 / span 10;
+                align-self: end;
+                .part-tags{
+                    min-width: 95px;
+                }
+            }
+            & > .part-description{
+                grid-row: span 5 / 22;
+                align-self: end;
+            }
+        }
+        @media all and (max-width: 360px){
+            .woman-image{
+                grid-column: 16 / span 10;
+                margin-top: 5px;
+            }
+            .part-description-block{
+                grid-column: 3 / span 16;
+            }
+        }
+    }
+
+    .voice-change{
+        grid-template-columns: repeat(24, minmax(0, 1fr));
+        .part-description-block{
+            grid-row: 2 / span 8;
+            grid-column: span 7 / -3;
+            justify-self: end;
+            margin-top: 15px;
+        }
+        .voice-image{
+            grid-row: 1 / span 11;
+            grid-column: 1 / span 14;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 791px;
+                aspect-ratio: 791 / 444;
+            }
+        }
+        & > .part-description{
+            grid-row: 14 / span 4;
+            grid-column: 3 / span 5;
+        }
+        .heart-image{
+            grid-row: 13 / span 6;
+            grid-column: 9 / span 8;
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            .part-image{
+                max-width: 308px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .eye-image{
+            grid-row: 12 / span 10;
+            grid-column: 18 / -1;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 382px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+
+        @media all and (max-width: 1050px){
+            .eye-image{
+                margin-top: 15px;
+            }
+        }
+        @media all and (max-width: 960px){
+            .part-description-block{
+                margin: 0;
+                grid-column: 16 / -1;
+                justify-self: start;
+                max-width: 250px;
+            }
+            .voice-image,
+            .heart-image,
+            .eye-image{
+                gap: 30px;
+            }
+            & > .part-description{
+                grid-column: 2 / span 7;
+            }
+            .heart-image{
+                grid-column: 10 / span 9;
+            }
+            .eye-image{
+                margin: 0;
+                grid-row: 15 / span 10;
+            }
+        }
+        @media all and (max-width: 650px){
+            .voice-image,
+            .heart-image,
+            .eye-image{
+                gap: 20px;
+            }
+            .eye-image{
+                grid-row: 14 / span 10;
+            }
+            .heart-image{
+                grid-column: 6 / span 10;
+            }
+            & > .part-description{
+                grid-row: 20 / span 4;
+                grid-column: 2 / span 10;
+            }
+        }
+        @media all and (max-width: 500px){
+            .voice-image{
+                .part-tags{
+                    min-width: 105px;
+                }
+            }
+            .heart-image{
+                grid-row: 11 / span 10;
+                grid-column: 8 / span 7;
+                flex-direction: column;
+                align-items: flex-end;
+            }
+            .eye-image{
+                grid-column-start: 17;
+                grid-row: 14 / span 11;
+            }
+        }
+        @media all and (max-width: 450px){
+            .eye-image{
+                grid-row: 14 / span 10;
+            }
+            & > .part-description{
+                grid-row: 20 / span 5;
+            }
+        }
+        @media all and (max-width: 380px){
+            .eye-image{
+                grid-row: 15 / span 9;
+            }
+            & > .part-description{
+                grid-column: 2 / span 12;
+                grid-row: 19 / span 5;
+            }
+        }
+        @media all and (max-width: 350px){
+            .eye-image{
+                margin-top: 15px;
+            }
+            .heart-image{
+                grid-column: 6 / span 7;
+            }
+        }
+    }
+
+    .make-achievement{
+        grid-template-columns: repeat(16, minmax(0, 1fr));
+        .part-description-block{
+            grid-row: 2 / span 10;
+            grid-column: 2 / span 6;
+            & > .part-description{
+                max-width: 300px;
+            }
+        }
+        .result-image{
+            grid-row: 1 / span 7;
+            grid-column: 8 / -2;
+            margin-left: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 40px;
+            .part-image{
+                max-width: 673px;
+                aspect-ratio: 673 / 236;
+            }
+        }
+        .achieve-image{
+            grid-row: 6 / span 6;
+            grid-column: 6 / span 5;
+            display: flex;
+            align-items: flex-end;
+            gap: 40px;
+            .part-image{
+                max-width: 268px;
+                aspect-ratio: 1 / 1;
+            }
+            .part-tags{
+                min-width: 95px;
+            }
+        }
+        & > .part-description{
+            grid-row: 8 / span 3;
+            grid-column: 11 / span 4;
+            max-width: 265px;
+            justify-self: center;
+        }
+
+        @media all and (max-width: 1350px){
+            .result-image{
+                grid-column: 9 / -1;
+            }
+            .part-description-block{
+                grid-column: 2 / span 7;
+                & > .part-description{
+                    max-width: 280px;
+                    padding-right: 15px;
+                }
+            }
+            & > .part-description{
+                margin-left: 20px;
+            }
+        }
+        @media all and (max-width: 1200px){
+            .part-description-block{
+                & > .part-description{
+                    max-width: 240px;
+                }
+            }
+            .achieve-image{
+                translate: 20px 0;
+            }
+        }
+        @media all and (max-width: 1050px){
+            .part-description-block{
+                grid-row: 2 / span 11;
+            }
+            & > .part-description{
+                grid-row: 7 / span 3;
+            }
+            .achieve-image{
+                grid-column: 6 / span 6;
+                grid-row: 7 / span 6;
+            }
+        }
+        @media all and (max-width: 960px){
+            .result-image,
+            .achieve-image{
+                gap: 30px;
+            }
+            .part-description-block{
+                grid-row: 2 / span 12;
+                margin-left: -10px;
+                & > .part-description{
+                    max-width: 210px;
+                }
+            }
+            & > .part-description{
+                grid-column: 12 / span 5;
+                grid-row: 8 / span 3;
+                margin: 0;
+                max-width: 230px;
+            }
+            .achieve-image{
+                .part-tags{
+                    min-width: 85px;
+                }
+            }
+        }
+        @media all and (max-width: 850px){
+            .part-description-block{
+                grid-row: 1 / span 11;
+                grid-column: 2 / span 12;
+                margin: 0;
+            }
+            .result-image{
+                grid-row: 3 / span 7;
+                margin: 0;
+            }
+            .achieve-image{
+                grid-row: 10 / span 6;
+                grid-column: 7 / span 6;
+                translate: 0;
+            }
+            & > .part-description{
+                grid-row: 9 / span 4;
+                grid-column: 11 / span 5;
+                margin-top: 20px;
+            }
+        }
+        @media all and (max-width: 768px){
+            .part-description-block{
+                & > .part-description{
+                    max-width: 210px;
+                    padding: 0;
+                }
+            }
+            .result-image{
+                grid-column: 8 / -1;
+                grid-row: 3 / span 8;
+            }
+            .achieve-image{
+                grid-column: 5 / span 7;
+                grid-row: 11 / span 7;
+                translate: 0 10px;
+            }
+            & > .part-description{
+                grid-row: 12 / span 3;
+                margin: 0;
+            }
+        }
+        @media all and (max-width: 650px){
+            .result-image,
+            .achieve-image{
+                gap: 20px;
+            }
+            .achieve-image{
+                grid-column: 4 / span 7;
+                grid-row: 13 / span 7;
+                translate: 0;
+            }
+            & > .part-description{
+                grid-row: 13 / span 3;
+                grid-column: 10 / span 5;
+            }
+        }
+        @media all and (max-width: 600px){
+            .achieve-image{
+                grid-column: 4 / span 8;
+                grid-row: 12 / span 7;
+            }
+            & > .part-description{
+                grid-row: 12 / span 4;
+            }
+        }
+        @media all and (max-width: 450px){
+            .result-image{
+                grid-column: 9 / -1;
+                margin-top: 10px;
+            }
+            & > .part-description{
+                grid-column: 10 / -1;
+                max-width: 120px;
+            }
+            .achieve-image{
+                grid-column: 3 / span 8;
+                .part-tags{
+                    min-width: 60px;
+                }
+            }
+        }
+        @media all and (max-width: 380px){
+            .achieve-image{
+                grid-column: 3 / span 10;
+            }
+        }
+    }
+
+    .makes-sense{
+        grid-template-columns: repeat(21, minmax(0, 1fr));
+        .part-description-block{
+            grid-row: 2 / span 8;
+            grid-column: 13 / span 7;
+            margin-top: 15px;
+        }
+        .woman-image{
+            grid-row: 1 / span 11;
+            grid-column: 3 / span 7;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 445px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .dog-image{
+            grid-row: 13 / span 9;
+            grid-column: 1 / span 6;
+            margin-top: 15px;
+            padding-right: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 357px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .flowers-image{
+            grid-row: 11 / span 6;
+            grid-column: 7 / span 5;
+            max-width: 267px;
+            aspect-ratio: 1 / 1;
+        }
+        & > .part-description{
+            grid-row: 18 / span 5;
+            grid-column: 8 / span 5;
+        }
+        .family-image{
+            grid-row: 12 / span 10;
+            grid-column: 14 / -3;
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 394px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+
+        @media all and (max-width: 1100px){
+            .family-image{
+                grid-row-start: 14;
+            }
+        }
+        @media all and (max-width: 960px){
+            .woman-image,
+            .dog-image,
+            .family-image{
+                gap: 30px;
+            }
+            .family-image{
+                grid-row: 15 / span 9;
+                margin: 10px 0 0 20px;
+            }
+            .part-description-block{
+                grid-column: 13 / span 8;
+            }
+            & > .part-description{
+                grid-column: 8 / span 6;
+            }
+        }
+        @media all and (max-width: 650px){
+            .woman-image,
+            .dog-image,
+            .family-image{
+                gap: 20px;
+            }
+            .family-image{
+                grid-row-start: 17;
+            }
+            .dog-image{
+                grid-column: 1 / span 5;
+                padding: 0;
+            }
+            & > .part-description{
+                grid-column: 7 / span 6;
+            }
+        }
+        @media all and (max-width: 500px){
+            & > .part-description{
+                grid-row: 22 / span 5;
+                grid-column: 4 / 13;
+            }
+            .family-image{
+                grid-column: 14 / -2;
+                margin: 0;
+            }
+        }
+        @media all and (max-width: 370px){
+            & > .part-description{
+                grid-row: 20 / span 5;
+                grid-column: 3 / 13;
+            }
+            .family-image{
+                grid-row: 18 / span 8;
+            }
+            .part-description-block{
+                grid-column: 13 / -1;
+            }
+            .flowers-image{
+                grid-row-start: 10;
+            }
+            .dog-image{
+                margin: 0;
+                grid-row: 12 / span 6;
+            }
+        }
+    }
+
+    .the-best{
+        grid-template-columns: repeat(33, minmax(0, 1fr));
+        .part-description-block{
+            grid-row: 1 / span 11;
+            grid-column: 3 / span 11;
+            margin-top: 20px;
+        }
+        .victory-image{
+            grid-row: 1 / span 10;
+            grid-column: 17 / span 10;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 410px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .best-image{
+            grid-row: 5 / span 7;
+            grid-column: span 6 / -1;
+            display: flex;
+            flex-direction: column-reverse;
+            gap: 40px;
+            .part-image{
+                max-width: 246px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .stairs-image{
+            grid-row: 13 / span 17;
+            grid-column: span 12 / 14;
+            justify-self: end;
+            margin-top: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 485px;
+                aspect-ratio: 485 / 753;
+            }
+        }
+        & > .part-description{
+            grid-row: 13 / span 3;
+            grid-column: 18 / span 13;
+            margin-top: 15px;
+        }
+        .bottle-image{
+            grid-row: 18 / span 7;
+            grid-column: 15 / span 8;
+            max-width: 317px;
+            aspect-ratio: 317 / 343;
+        }
+        .legs-image{
+            grid-row: 19 / span 5;
+            grid-column: 25 / span 6;
+            max-width: 233px;
+            aspect-ratio: 233 / 230;
+        }
+        .powerbank-image{
+            grid-row: 26 / span 5;
+            grid-column: 17 / span 8;
+            max-width: 312px;
+            aspect-ratio: 312 / 207;
+        }
+        .bag-image{
+            grid-row: 26 / span 7;
+            grid-column: 26 / -1;
+            max-width: 312px;
+            aspect-ratio: 312 / 315;
+        }
+
+        @media all and (max-width: 1060px){
+            .stairs-image{
+                grid-row-start: 15;
+                margin: 0;
+            }
+            & > .part-description{
+                margin: 0;
+            }
+        }
+        @media all and (max-width: 960px){
+            .victory-image,
+            .best-image,
+            .stairs-image{
+                gap: 30px;
+            }
+            .part-description-block{
+                grid-column: 3 / span 13;
+                .part-description{
+                    max-width: 330px;
+                }
+            }
+            & > .part-description{
+                grid-column: 18 / span 14;
+            }
+        }
+        @media all and (max-width: 850px){
+            .stairs-image{
+                grid-row: 17 / span 16;
+            }
+            & > .part-description{
+                grid-row: 12 / span 6;
+            }
+            .best-image{
+                translate: 0 -10px;
+            }
+        }
+        @media all and (max-width: 650px){
+            .victory-image,
+            .best-image,
+            .stairs-image{
+                gap: 20px;
+            }
+            .best-image{
+                translate: 0;
+                grid-row: 4 / span 7;
+                .part-tags{
+                    min-width: 100px;
+                }
+            }
+            & > .part-description{
+                grid-row: 12 / span 6;
+                grid-column: 18 / -2;
+                margin: 0;
+            }
+        }
+        @media all and (max-width: 500px){
+            .part-description-block{
+                grid-column: 3 / span 18;
+                .part-description{
+                    max-width: 220px;
+                }
+            }
+            .victory-image{
+                grid-column: 21 / span 10;
+                .part-tags{
+                    min-width: 80px;
+                }
+            }
+            .best-image{
+                flex-direction: column;
+                grid-row: 10 / span 7;
+                grid-column: 27 / -1;
+                .part-tags{
+                    min-width: 85px;
+                }
+            }
+            .legs-image{
+                grid-row-start: 17;
+                margin-top: 10px;
+            }
+            .bag-image{
+                grid-row-start: 23;
+            }
+            & > .part-description{
+                grid-row: 31 / span 5;
+                grid-column: 16 / -2;
+            }
+        }
+        @media all and (max-width: 400px){
+            .best-image{
+                grid-row: 9 / span 7;
+                grid-column: 25 / -2;
+                .part-tags{
+                    min-width: 85px;
+                }
+            }
+            .legs-image{
+                grid-row-start: 16;
+                grid-column: 25 / span 8;
+                margin: 0;
+            }
+            .bag-image{
+                grid-row-start: 22;
+            }
+            .powerbank-image{
+                grid-column: 16 / span 9;
+                grid-row-start: 25;
+            }
+            & > .part-description{
+                grid-row: 30 / span 5;
+                grid-column: 11 / -3;
+            }
+        }
+    }
+
+    .likes{
+        grid-template-columns: repeat(32, minmax(0, 1fr));
+        .part-description-block{
+            grid-row: 2 / span 10;
+            grid-column: 20 / span 11;
+        }
+        .man-image{
+            grid-row: 6 / span 7;
+            grid-column: 1 / span 6;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 261px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .likes-image{
+            grid-row: 1 / span 8;
+            grid-column: 8 / span 10;
+            max-width: 395px;
+            aspect-ratio: 1 / 1;
+        }
+        & > .part-description{
+            grid-row: 11 / span 5;
+            grid-column: 9 / span 9;
+            margin-top: 25px;
+            max-width: 320px;
+        }
+        .woman-image{
+            grid-row: 13 / span 5;
+            grid-column: 19 / -1;
+            max-width: 599;
+            aspect-ratio: 599 / 226;
+            align-self: end;
+        }
+
+        @media all and (max-width: 1050px){
+            .woman-image{
+                grid-row: 16 / span 4;
+            }
+        }
+        @media all and (max-width: 960px){
+            .man-image{
+                gap: 30px;
+            }
+            .part-description-block{
+                grid-column: 20 / -1;
+                .part-description{
+                    max-width: 300px;
+                }
+            }
+            .woman-image{
+                grid-row: 17 / span 5;
+            }
+        }
+        @media all and (max-width: 768px){
+            .woman-image{
+                grid-row: 16 / span 5;
+            }
+        }
+        @media all and (max-width: 650px){
+            .man-image{
+                gap: 20px;
+                grid-column: 1 / span 7;
+                grid-row: 8 / span 9;
+                margin: 0;
+            }
+            .likes-image{
+                grid-column: 9 / span 9;
+            }
+            & > .part-description{
+                grid-row: 16 / span 5;
+                grid-column: 5 / span 12;
+                margin: 0;
+            }
+            .woman-image{
+                grid-column: 18 / -1;
+            }
+            .part-description-block{
+                .part-description{
+                    margin-left: -50px;
+                }
+            }
+        }
+        @media all and (max-width: 450px){
+            .likes-image{
+                grid-column-start: 7;
+            }
+            .part-description-block{
+                grid-column-start: 18;
+            }
+            .man-image{
+                grid-column: 1 / span 8;
+            }
+            & > .part-description{
+                grid-column: 3 / span 13;
+            }
+            .woman-image{
+                grid-column-start: 17;
+                grid-row: 16 / span 4;
+            }
+        }
+        @media all and (max-width: 390px){
+            .man-image{
+                grid-row-start: 7;
+            }
+            & > .part-description{
+                grid-column: 1 / span 14;
+                grid-row: 16 / span 6;
+            }
+            .woman-image{
+                grid-column-start: 16;
+                grid-row: 18 / span 3;
+            }
+        }
+    }
+
+    .achievements{
+        grid-template-columns: repeat(8, minmax(90px, 1fr));
+        grid-auto-rows: auto;
+        margin: -70px 0;
+        .achievement{
+            aspect-ratio: 1 / 1;
+            line-height: 0;
+            justify-self: center;
+            align-self: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3px;
+            max-width: 140px;
+            img{
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+            }
+        }
+        @media all and (max-width: 1200px){
+            .part-tags{
+                font-size: 14px;
+            }
+        }
+        @media all and (max-width: 960px){
+            margin: -50px 0;
+            .part-tags{
+                font-size: 12px;
+            }
+        }
+        @media all and (max-width: 768px){
+            grid-template-columns: repeat(4, minmax(90px, 1fr));
+            margin: -40px 0;
+            .part-tags{
+                font-size: 16px;
+            }
+        }
+        @media all and (max-width: 600px){
+            margin: -20px 0;
+            .part-tags{
+                font-size: 14px;
+            }
+        }
+        @media all and (max-width: 450px){
+            .part-tags{
+                font-size: 12px;
+            }
+        }
+        @media all and (max-width: 400px){
+            grid-template-columns: repeat(4, minmax(70px, 1fr));
+            .part-tags{
+                font-size: 10px;
+            }
+        }
+    }
+
+    .beyond-campaigns{
+        grid-template-columns: repeat(33, minmax(0, 1fr));
+        .part-title{
+            font-family: 'Science Gothic', sans-serif;
+            line-height: 1;
+            font-size: 4.875rem;
+            font-width: extra-condensed;
+            font-stretch: extra-condensed;
+        }
+        .part-subtitle{
+            margin-bottom: 80px;
+            @media all and (max-width: 960px){
+                margin-bottom: 50px;
+            }
+            @media all and (max-width: 768px){
+                margin-bottom: 40px;
+            }
+            @media all and (max-width: 600px){
+                margin-bottom: 30px;
+            }
+        }
+        .part-description-block{
+            grid-row: 2 / span 7;
+            grid-column: 3 / span 22;
+            margin-top: 30px;
+            .part-description{
+                max-width: 500px;
+            }
+        }        
+        .children-image{
+            grid-row: 5 / span 5;
+            grid-column: span 5 / 24;
+            justify-self: end;
+            max-width: 176px;
+            aspect-ratio: 176 / 235;
+        }
+        .dream-image{
+            grid-row: 1 / span 9;
+            grid-column: 25 / -1;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 362px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .run-image{
+            grid-row: 10 / span 11;
+            grid-column: 1 / span 13;
+            margin-top: 25px;
+            max-width: 519px;
+            aspect-ratio: 1 / 1;
+        }
+        .together-image{
+            grid-row: 11 / span 8;
+            grid-column: 15 / span 7;
+            display: flex;
+            flex-direction: column-reverse;
+            gap: 40px;
+            .part-image{
+                max-width: 292px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .woman-image{
+            grid-row: 11 / span 7;
+            grid-column: 26 / -1;
+            margin-top: 20px;
+            max-width: 316px;
+            aspect-ratio: 1 / 1;
+        }
+        .team-sense-image{
+            grid-row: 22 / span 5;
+            grid-column: 8 / span 6;
+            max-width: 250px;
+            aspect-ratio: 1 / 1;
+        }
+        .winner-image{
+            grid-row: 21 / span 5;
+            grid-column: 17 / span 5;
+            margin-top: 20px;
+            max-width: 208px;
+            aspect-ratio: 1 / 1;
+        }
+        .team-image{
+            grid-row: 19 / span 7;
+            grid-column: 23 / -3;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 364px;
+                aspect-ratio: 364 / 273;
+            }
+        }
+        .bag-image{
+            grid-row: 28 / span 6;
+            grid-column: 11 / span 5;
+            align-self: end;
+            max-width: 199px;
+            aspect-ratio: 199 / 299;
+        }
+        .result{
+            grid-row: span 5 / 34;
+            grid-column: 19 / -1;
+            align-self: end;
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            .result-count{
+                font-family: 'Science Gothic', sans-serif;
+                line-height: 1;
+                font-size: 8.125rem;
+                font-width: extra-condensed;
+                font-stretch: extra-condensed;
+            }
+            .result-description{
+                font-family: 'Science Gothic', sans-serif;
+                line-height: 1;
+                font-size: 3rem;
+                font-width: extra-condensed;
+                font-stretch: extra-condensed;
+                margin-top: 20px;
+            }
+            @media all and (max-width: 600px){
+                .result-count{
+                    font-size: 6rem;
+                }
+            }
+            @media all and (max-width: 450px){
+                .result-count{
+                    font-size: 4rem;
+                }
+                .result-description{
+                    font-size: 2.5rem;
+                }
+            }
+        }
+
+        @media all and (max-width: 1200px){
+            .part-description-block{
+                .part-description{
+                    max-width: 400px;
+                }
+            }
+        }
+        @media all and (max-width: 960px){
+            .dream-image,
+            .together-image,
+            .team-image{
+                gap: 30px;
+            }
+            .part-description-block{
+                margin: 0;
+                .part-description{
+                    max-width: 330px;
+                }
+            }
+            .children-image{
+                grid-row-start: 6;
+            }
+            .bag-image{
+                grid-column-start: 10;
+            }
+            .result{
+                grid-column-start: 16;
+                .result-description{
+                    min-width: 245px;
+                }
+            }
+        }
+        @media all and (max-width: 768px){
+            .part-description-block{
+                .part-description{
+                    max-width: 270px;
+                }
+            }
+            .result{
+                .result-description{
+                    min-width: 205px;
+                }
+            }
+        }
+        @media all and (max-width: 650px){
+            .dream-image,
+            .together-image,
+            .team-image{
+                gap: 20px;
+            }
+            .part-description-block{
+                grid-column: 2 / span 23;
+                .part-description{
+                    max-width: 250px;
+                }
+            }
+            .run-image{
+                grid-row-start: 13;
+                margin: 0;
+            }
+            .children-image{
+                grid-column: 18 / span 6;
+            }
+            .together-image{
+                grid-row-start: 13;
+            }
+            .team-sense-image{
+                grid-column: 7 / span 7;
+                grid-row: 24 / span 6;
+            }
+            .bag-image{
+                grid-column: 8 / span 6;
+                grid-row: 30 / span 7;
+            }
+            .winner-image{
+                grid-column: 16 / span 6;
+                grid-row: 22 / span 5;
+                margin: 0;
+            }
+            .result{
+                grid-row: span 7 / 37;
+                grid-column-start: 15;
+                gap: 20px;
+            }
+        }
+        @media all and (max-width: 600px){
+            .part-title{
+                font-size: 4.25rem;
+            }
+            .part-description-block{
+                grid-column: 3 / span 22;
+                .part-description{
+                    max-width: 200px;
+                }
+            }
+            .result{
+                .result-description{
+                    margin-top: 10px;
+                    min-width: 150px;
+                }
+            }
+        }
+        @media all and (max-width: 500px){
+            .part-description-block{
+                grid-row-start: 1;
+                .part-description{
+                    max-width: 180px;
+                }
+            }
+            .result{
+                .result-description{
+                    min-width: 165px;
+                }
+            }
+        }
+        @media all and (max-width: 450px){
+            .part-title{
+                font-size: 3.25rem;
+            }
+            .part-description-block{
+                .part-description{
+                    max-width: 140px;
+                }
+            }
+            .dream-image{
+                grid-column: 24 / -1;
+                grid-row: 1 / span 8;
+            }
+            .children-image{
+                grid-column: 17 / span 6;
+                grid-row: 5 / span 4;
+            }
+            .woman-image{
+                grid-column: 25 / -1;
+                grid-row: 10 / span 4;
+                margin: 0;
+            }
+            .together-image{
+                flex-direction: row;
+                align-items: flex-end;
+                grid-row: 12 / span 6;
+                grid-column: 15 / span 14;
+            }
+            .team-image{
+                grid-column: 19 / -1;
+            }
+            .winner-image{
+                grid-column: 11 / span 7;
+                grid-row: 22 / span 4;
+            }
+            .team-sense-image{
+                grid-column: 1 / span 9;
+                grid-row: 23 / span 5;
+            }
+            .bag-image{
+                grid-column: 5 / span 7;
+                grid-row: 30 / span 6 ;
+            }
+            .result{
+                grid-column: 16 / -1;
+                grid-row: span 6 / 36;
+                .result-description{
+                    min-width: 140px;
+                }
+            }
+        }
+        @media all and (max-width: 380px){
+            .part-description-block{
+                grid-column: 3 / span 25;
+                .part-description{
+                    max-width: 125px;
+                }
+            }
+            .dream-image{
+                grid-row-start: 3;
+            }
+            .children-image{
+                grid-row-start: 6;
+            }
+            .woman-image{
+                grid-row-start: 11;
+                margin-top: 10px;
+            }
+            .together-image{
+                grid-row: 12 / span 6;
+                grid-column: 15 / span 16;
+            }
+            .winner-image{
+                grid-row: 21 / span 4;
+            }
+            .team-sense-image{
+                grid-row: 22 / span 5;
+            }
+            .bag-image{
+                grid-row: 28 / span 6 ;
+                grid-column: 3 / span 8;
+            }
+            .result{
+                grid-row: span 6 / 34;
+                grid-column-start: 12;
+            }
+        }
+    }
+</style>

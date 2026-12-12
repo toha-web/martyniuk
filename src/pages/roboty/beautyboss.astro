@@ -1,15 +1,660 @@
 ---
+import { Image } from 'astro:assets';
+
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectHero from "../../components/ProjectHero.astro";
+import ProjectFooter from '../../components/ProjectFooter.astro';
+
+import heroImage from "../../assets/images/boss/boss-hero.jpg";
+const heroTitle = ["BEAUTY B.O.S.S.", "краса поза", "досконалістю"];
+const heroDate = "2019";
+const heroDescription = ["айдентика", "дизайн логотипу", "генеративний патерн", "артдирекшн", "друк", "мерч"];
+
+const footerTitle = "BEAUTY B.O.S.S.";
+const footerSubtitle = ["краса поза досконалістю", "2019"];
+const footerDescription = heroDescription;
+
+const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/boss/*.{jpg,png}", { eager: true, import: 'default' });
 ---
 
 <BaseLayout
-    title="About"
-    description="Alex Martyniuk is a Ukrainian designer and art director specializing in brand identity, visual systems, and spatial design. With a keen eye for detail and a passion for creating meaningful experiences, Alex helps brands connect with their audiences through thoughtful design solutions."
+    title="Beauty B.O.S.S."
+    description="Смілива айдентика б'юті-бренду, що кидає виклик традиційним канонам краси. Виразна типографіка, яскраві візуальні рішення та бунтарський характер, що підкреслює індивідуальність."
     og={{
-        title: "Alex Martyniuk - Designer & Art Director",
-        image: "https://example.com/og-image.jpg",
-        video: "../assets/main_video.mp4",
+        title: "Beauty Boss — Краса поза правилами | Алекс Мартинюк",
+        image: new URL("/images/boss.jpg", Astro.url).href,
     }}
 >
-    <h1>Босс</h1>
+    <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
+    <div class="project-parts">
+        <div class="project-part starting-point">
+            <div class="part-description-block">
+                <div class="part-description">Айдентика побудована на ідеї, що краса не має бути ідеальною. Замість того щоб приховувати недосконалість, система робить її помітною та перетворює на характер</div>
+            </div>
+            <div class="part-image logo-white-image">
+                <Image src={projectImages["/src/assets/images/boss/logo-white.png"]} alt="Project description image" />
+            </div>
+            <div class="part-image logo-bg-grey-image">
+                <Image src={projectImages["/src/assets/images/boss/logo-bg-grey.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image logo-bg-white-image">
+                <Image src={projectImages["/src/assets/images/boss/logo-bg-white.jpg"]} alt="Project description image" />
+            </div>
+        </div>
+        <div class="project-part perfect-grid">
+            <div class="part-description-block">
+                <div class="part-title">порушуючи<br />ідеальну сітку</div>
+                <div class="part-description">Я побудувала патерн на точній повторюваній сітці, а потім навмисно деформувала її структуру. Один базовий модуль може розтягуватися, згинатися та зміщуватися, створюючи різні композиції й зберігаючи впізнавану візуальну мову</div>
+            </div>
+            <div class="part-image pattern-big-image">
+                <Image src={projectImages["/src/assets/images/boss/pattern-big.jpg"]} alt="Project description image" />
+            </div>
+            <div class="pattern-big-white-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/boss/pattern-big-white.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    структура<br />
+                    деформація<br />
+                    індивідуальність
+                </div>
+            </div>
+            <div class="pattern-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/boss/pattern.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    недосконалість<br />
+                    стає<br />
+                    системою
+                </div>
+            </div>
+            <div class="part-image pattern-sm-image">
+                <Image src={projectImages["/src/assets/images/boss/pattern-sm.jpg"]} alt="Project description image" />
+            </div>
+            <div class="pattern-sm-white-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/boss/pattern-sm-white.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    один модуль —<br />
+                    безліч варіацій
+                </div>
+            </div>
+        </div>
+        <div class="project-part motion-identity">
+            <div class="part-description-block">
+                <div class="part-title">айдентика в русі</div>
+                <div class="part-subtitle">від візуального принципу до фізичних носіїв</div>
+                <div class="part-description">Візуальна система створена для різних форматів і масштабів. Деформований патерн став її головним виразним елементом — від делікатної деталі до сміливого графічного акценту в друці, мерчі та брендованих матеріалах</div>
+            </div>
+            <div class="clothes-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/boss/clothes.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    патерн стає<br />
+                    графікою
+                </div>
+            </div>
+            <div class="pads-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/boss/pads.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    від деталі до<br />
+                    акценту
+                </div>
+            </div>
+            <div class="cards-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/boss/cards.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    створено<br />
+                    для<br />
+                    адаптації
+                </div>
+            </div>
+        </div>
+        <div class="project-part beyond-perfection">
+            <div class="part-title">поза досконалістю</div>
+            <div class="part-description">Результат — айдентика, де недосконалість не є відхиленням від системи — вона і є системою. Гнучка візуальна мова залишається впізнаваною саме тому, що не має щоразу виглядати однаково</div>
+            <div class="interier-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/boss/interier.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    інакші за<br />
+                    задумом
+                </div>
+            </div>
+        </div>
+    </div>
+    <ProjectFooter title={footerTitle}, subtitle={footerSubtitle} description={footerDescription}/>
 </BaseLayout>
+
+<style>
+    .project-parts{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between; 
+        row-gap: 150px;
+        margin-bottom: 150px;
+        @media all and (max-width: 960px){
+            row-gap: 100px;
+            margin-bottom: 100px;
+        }
+        @media all and (max-width: 768px){
+            row-gap: 80px;
+            margin-bottom: 80px;
+        }
+        @media all and (max-width: 600px){
+            row-gap: 50px;
+            margin-bottom: 50px;
+        }
+    }
+    .part-description-block{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .part-title{
+        font-family: 'Science Gothic', sans-serif;
+        line-height: 1;
+        font-size: 3rem;
+        font-width: extra-condensed;
+        font-stretch: extra-condensed;
+        margin-bottom: 10px;
+        @media all and (max-width: 450px){
+            font-size: 2.5rem;
+        }
+    }
+    .part-subtitle{
+        font-family: 'Mulish', sans-serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+        margin-bottom: 80px;
+        @media all and (max-width: 960px){
+            margin-bottom: 50px;
+        }
+        @media all and (max-width: 768px){
+            margin-bottom: 40px;
+        }
+        @media all and (max-width: 600px){
+            margin-bottom: 30px;
+        }
+    }
+    .part-description{
+        font-family: 'Mulish', sans-serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+        @media all and (max-width: 850px){
+            font-size: 1.4rem;
+        }
+    }
+    .part-image{
+        width: 100%;
+        border-radius: 25px;
+        overflow: hidden;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media all and (max-width: 850px){
+            border-radius: 20px;
+        }
+        @media all and (max-width: 600px){
+            border-radius: 10px;
+        }
+    }
+    .part-tags{
+        font-family: 'Mulish', sans-serif;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 1.2;
+        @media all and (max-width: 960px){
+            font-size: 14px;
+        }
+        @media all and (max-width: 768px){
+            font-size: 12px;
+        }
+        @media all and (max-width: 600px){
+            font-size: 10px;
+        }
+    }
+
+    .project-part{
+        display: grid;
+        grid-auto-rows: clamp(20px, 3.7vw, 50px);
+        grid-template-columns: repeat(18, minmax(0, 1fr));
+    }
+
+    .starting-point{
+        .part-description-block{
+            grid-row: 1 / span 3;
+            grid-column: 10 / span 6;
+            margin-left: -15px;
+        }
+        .logo-white-image{
+            grid-row: 1 / span 7;
+            grid-column: 2 / span 6;
+            max-width: 461px;
+            aspect-ratio: 461 / 336;
+        }
+        .logo-bg-grey-image{
+            grid-row: 7 / span 6;
+            grid-column: span 5 / 14;
+            max-width: 327px;
+            aspect-ratio: 327 / 269;
+            justify-self: end;
+        }
+        .logo-bg-white-image{
+            grid-row: 6 / span 4;
+            grid-column: 14 / span 4;
+            max-width: 213px;
+            aspect-ratio: 213 / 175;
+            margin-left: 40px;
+            margin-top: -20px;
+        }
+
+        @media all and (max-width: 768px){
+            .part-description-block{
+                grid-column: 9 / span 7;
+            }
+            .logo-bg-white-image{
+                grid-column: 15 / span 4;
+                grid-row: 5 / span 4;
+                margin: 0;
+            }
+        }
+        @media all and (max-width: 500px){
+            .part-description-block{
+                grid-column: 9 / span 8;
+                margin: 0;
+            }
+            .logo-bg-grey-image{
+                grid-row: 8 / span 5;
+                grid-column: 8 / span 5;
+                justify-self: start;
+            }
+            .logo-bg-white-image{
+                grid-row: 6 / span 4;
+                grid-column: 14 / -1;
+            }
+        }
+        @media all and (max-width: 400px){
+            .part-description-block{
+                grid-column: 9 / span 9;
+            }
+            .logo-bg-grey-image{
+                grid-column: 7 / span 6;
+            }
+        }
+    }
+
+    .perfect-grid{
+        .part-description-block{
+            grid-row: 1 / span 8;
+            grid-column: 2 / span 5;
+        }
+        .part-title{
+            margin-bottom: 80px;
+            @media all and (max-width: 960px){
+                margin-bottom: 50px;
+            }
+            @media all and (max-width: 768px){
+                margin-bottom: 40px;
+            }
+            @media all and (max-width: 600px){
+                margin-bottom: 30px;
+            }
+        }
+        .pattern-big-image{
+            grid-row: 3 / span 8;
+            grid-column: 8 / -1;
+            max-width: 775px;
+            aspect-ratio: 775 / 400;
+        }
+        .pattern-big-white-image{
+            grid-row: 11 / span 11;
+            grid-column: 1 / span 6;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            padding-right: 25px;
+            .part-image{
+                max-width: 430px;
+                aspect-ratio: 430 / 446;
+            }
+        }
+        .pattern-image{
+            grid-row: 13 / span 7;
+            grid-column: 7 / span 6;
+            margin-top: 25px;
+            margin-left: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            .part-image{
+                max-width: 310px;
+                aspect-ratio: 310 / 325;
+            }
+            .part-tags{
+                min-width: 120px;
+            }
+        }
+        .pattern-sm-image{
+            grid-row: 12 / span 4;
+            grid-column: span 3 / 17;
+            max-width: 165px;
+            aspect-ratio: 165 / 172;
+            justify-self: end;
+            margin-top: 30px;
+        }
+        .pattern-sm-white-image{
+            grid-row: 17 / span 7;
+            grid-column: 12 / -1;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 522px;
+                aspect-ratio: 522 / 269;
+            }
+        }
+
+        @media all and (max-width: 1250px){
+            .pattern-sm-image{
+                margin-top: 0;
+            }
+        }
+        @media all and (max-width: 1050px){
+            .pattern-big-white-image{
+                grid-row: 12 / span 11;
+            }
+        }
+        @media all and (max-width: 960px){
+            .pattern-big-white-image,
+            .pattern-image,
+            .pattern-sm-white-image{
+                gap: 30px;
+            }
+            .pattern-big-white-image{
+                grid-row: 13 / span 11;
+                margin-top: 15px;
+            }
+        }
+        @media all and (max-width: 850px){
+            .pattern-big-white-image{
+                grid-row: 15 / span 11;
+                margin-top: 0px;
+            }
+            .pattern-image{
+                margin: 0;
+                .part-tags{
+                    min-width: 105px;
+                }
+            }
+        }
+        @media all and (max-width: 768px){
+            .pattern-image{
+                grid-column: 7 / span 7;
+            }
+        }
+        @media all and (max-width: 650px){
+            .pattern-big-white-image,
+            .pattern-image,
+            .pattern-sm-white-image{
+                gap: 20px;
+            }
+            .part-description-block{
+                grid-column: 1 / span 6;
+            }
+            .pattern-image{
+                .part-tags{
+                    min-width: 90px;
+                }
+            }
+            .pattern-big-white-image{
+                grid-row: 15 / span 10;
+            }
+            .pattern-sm-image{
+                grid-column: span 3 / 18;
+            }
+        }
+        @media all and (max-width: 600px){
+            .pattern-image{
+                .part-tags{
+                    min-width: 60px;
+                }
+            }
+        }
+        @media all and (max-width: 500px){
+            .pattern-sm-image{
+                grid-row: 11 / span 4;
+                grid-column: 15 / span 3;
+                justify-self: start;
+                margin-top: 0px;
+            }
+            .pattern-image{
+                grid-row: 12 / span 4;
+                grid-column: 7 / span 7;
+            }
+        }
+        @media all and (max-width: 450px){
+            .part-description-block{
+                grid-column: 1 / span 7;
+            }
+            .pattern-big-image{
+                grid-row: 2 / span 6;
+                grid-column: 9 / -1;
+            }
+            .pattern-sm-image{
+                grid-row: 9 / span 4;
+                grid-column: 15 / -1;
+            }
+            .pattern-image{
+                grid-row: 13 / span 5;
+                grid-column: 8 / span 9;
+                align-items: flex-end;
+            }
+            .pattern-sm-white-image{
+                grid-row: 19 / span 7;
+                grid-column: 10 / -1;
+            }
+        }
+        @media all and (max-width: 370px){
+            .pattern-sm-image{
+                grid-row: 8 / span 4;
+            }
+            .pattern-image{
+                grid-row: 10 / span 5;
+                grid-column: 10 / span 9;
+                transform: translateX(-10px);
+            }
+            .pattern-big-white-image{
+                grid-row: 15 / span 9;
+                grid-column: 1 / span 8;
+            }
+            .pattern-sm-white-image{
+                grid-row: 17 / span 7;
+                grid-column: 9 / -1;
+            }
+        }
+    }
+
+    .motion-identity{
+        .part-description-block{
+            grid-row: 3 / span 7;
+            grid-column: 10 / span 8;
+            margin-top: 25px;
+            max-width: 550px;
+        }
+        .clothes-image{
+            grid-row: 1 / span 14;
+            grid-column: 1 / span 8;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 579px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        .pads-image{
+            grid-row: 14 / span 8;
+            grid-column: 7 / span 6;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            margin-left: -30px;
+            padding-right: 30px;
+            .part-image{
+                max-width: 452px;
+                aspect-ratio: 452 / 322;
+            }
+        }
+        .cards-image{
+            grid-row: 12 / span 7;
+            grid-column: 13 / -1;
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            .part-image{
+                max-width: 320px;
+                aspect-ratio: 1 / 1;
+            }
+            .part-tags{
+                min-width: 50px;
+            }
+        }
+
+        @media all and (max-width: 960px){
+            .clothes-image,
+            .pads-image,
+            .cards-image{
+                gap: 30px;
+            }
+            .part-description-block{
+                grid-row: 2 / span 10;
+                grid-column: 10 / -1;
+                max-width: 350px;
+                margin-top: 0;
+            }
+        }
+        @media all and (max-width: 650px){
+            .clothes-image,
+            .pads-image,
+            .cards-image{
+                gap: 20px;
+            }
+            .cards-image{
+                .part-tags{
+                    min-width: 40px;
+                }
+            }
+        }
+        @media all and (max-width: 500px){
+            .part-description-block{
+                grid-row: 1 / span 9;
+            }
+            .clothes-image{
+                grid-row: 3 / span 14;
+            }
+            .pads-image{
+                grid-row: 16 / span 8;
+                grid-column: 5 / span 6;
+                margin: 0;
+                padding: 0;
+            }
+            .cards-image{
+                grid-row: 11 / span 6;
+                grid-column: 12 / -1;
+            }
+        }
+        @media all and (max-width: 400px){
+            .pads-image{
+                grid-row: 15 / span 7;
+                grid-column: 4 / span 6;
+            }
+            .cards-image{
+                grid-row: 12 / span 6;
+                grid-column: 11 / -1;
+            }
+        }
+        @media all and (max-width: 370px){
+            .cards-image{
+                grid-row: 13 / span 6;
+            }
+            .pads-image{
+                grid-row: 15 / span 6;
+            }
+        }
+    }
+
+    .beyond-perfection{
+        .part-title{
+            grid-row: 1 / span 1;
+            grid-column: 2 / -1;
+        }
+        .interier-image{
+            grid-row: 3 / span 14;
+            grid-column: 1 / -1;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 1360px;
+                aspect-ratio: 1360 / 615;
+            }
+        }
+        .part-description{
+            grid-row: 16 / span 3;
+            grid-column: 10 / span 8;
+        }
+
+        @media all and (max-width: 960px) {
+            .interier-image{
+                gap: 30px;
+                margin-top: 10px;
+            }
+            .part-description{
+                grid-row: 16 / span 4;
+            }
+        }
+        @media all and (max-width: 650px) {
+            .interier-image{
+                gap: 20px;
+            }
+            .part-description{
+                grid-row: 16 / span 4;
+            }
+        }
+        @media all and (max-width: 500px) {
+            .part-description{
+                grid-row: 15 / span 4;
+            }
+        }
+        @media all and (max-width: 450px) {
+            .interier-image{
+                margin-top: 0px;
+            }
+            .part-description{
+                grid-row: 13 / span 5;
+            }
+        }
+        @media all and (max-width: 370px) {
+            .part-description{
+                grid-row: 12 / span 5;
+                grid-column: 10 / -1;
+            }
+        }
+        @media all and (max-width: 340px) {
+            .part-description{
+                grid-row: 11 / span 5;
+            }
+        }
+    }
+</style>
