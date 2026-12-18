@@ -23,7 +23,7 @@ const achievementsImages = import.meta.glob<ImageMetadata>("/src/assets/images/s
     description="Сучасний погляд на банківський дизайн: виразні бренд-комунікації, креативні візуальні рішення та поєднання айдентики з цифровими й фізичними форматами."
     og={{
         title: "Sense Bank — Брендинг і візуальні комунікації | Алекс Мартинюк",
-        image: new URL("/images/sense.jpg", Astro.url).href,
+        image: new URL("/images/sense.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>

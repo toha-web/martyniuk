@@ -22,9 +22,910 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/print/
     description="Добірка річних звітів, каталогів, корпоративних видань і концептуальних календарів. Типографіка, верстка та візуальний сторітелінг."
     og={{
         title: "Редакційний дизайн і поліграфія | Алекс Мартинюк",
-        image: new URL("/images/print.jpg", Astro.url).href,
+        image: new URL("/images/print.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
+    <div class="project-parts">
+        <div class="project-part zeus">
+            <div class="part-description-block">
+                <div class="part-title">рік італійських смаків</div>
+                <div class="part-subtitle">ZEUS CERAMICA | 2017</div>
+                <div class="part-tags">
+                    креативна концепція<br />
+                    артдирекшн<br />
+                    редакційний дизайн<br />
+                    верстка й типографіка
+                </div>
+                <div class="part-description">Концептуальний календар, натхненний італійськими кулінарними традиціями. Кожен місяць — окрема сезонна історія, створена через гастрономічні образи, рецепти, графічні деталі та виразну типографіку</div>
+            </div>
+            <div class="zeus-ceramica-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/zeus-ceramica.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    натхнення Італією —<br />
+                    місяць за місяцем
+                </div>
+            </div>
+             <div class="zeus-pasta-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/zeus-pasta.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    12 місяців —<br />
+                    12 візуальних<br />
+                    історій
+                </div>
+            </div>
+             <div class="zeus-minestrone-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/zeus-minestrone.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    де кулінарні традиції<br />
+                    зустрічаються з<br />
+                    дизайном
+                </div>
+            </div>
+            <div class="part-description">Добірка друкованих видань для брендів із різних сфер — від концептуальних календарів і журналів до річних звітів та каталогів. У кожному проєкті поєднуються візуальна історія, типографіка, фотографія та структурована інформація</div>
+            <div class="part-image zeus-panettone-image">
+                <Image src={projectImages["/src/assets/images/print/zeus-panettone.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image zeus-ricotta-image">
+                <Image src={projectImages["/src/assets/images/print/zeus-ricotta.jpg"]} alt="Project description image" />
+            </div>
+        </div>
+        <div class="project-part ingo">
+            <div class="part-description-block">
+                <div class="part-title">інформація в<br />перспективі</div>
+                <div class="part-subtitle">INGO UKRAINE | 2015</div>
+                <div class="part-tags">
+                    редакційний дизайн<br />
+                    інформаційний дизайн<br />
+                    візуалізація даних<br />
+                    верстка й типографіка
+                </div>
+                <div class="part-description">Корпоративний річний звіт, що поєднує структуровану інформацію, фінансові дані та візуальну історію. Чітка типографічна ієрархія та інфографіка роблять складний контент зрозумілим і цілісним</div>
+            </div>
+            <div class="ingo-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/ingo.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    цифри стають<br />
+                    візуальними<br />
+                    історіями
+                </div>
+            </div>
+            <div class="ingo-stability-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/ingo-stability.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    баланс даних,<br />
+                    типографіки та<br />
+                    простору
+                </div>
+            </div>
+            <div class="part-image ingo-medical-image">
+                <Image src={projectImages["/src/assets/images/print/ingo-medical.jpg"]} alt="Project description image" />
+            </div>
+        </div>
+        <div class="project-part mhp">
+            <div class="part-description-block">
+                <div class="part-title">зростання в перспективі</div>
+                <div class="part-subtitle">MХП | 2017</div>
+                <div class="part-tags">
+                    редакційний дизайн<br />
+                    верстка<br />
+                    інформаційний дизайн<br />
+                    типографіка
+                </div>
+                <div class="part-description">Корпоративне видання, побудоване на чіткій редакційній системі. Фотографія, інфографіка та типографіка створюють послідовну візуальну мову для складного бізнес-контенту</div>
+            </div>
+            <div class="part-image mhp-image">
+                <Image src={projectImages["/src/assets/images/print/mhp.jpg"]} alt="Project description image" />
+            </div>
+            <div class="mhp-complex-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/mhp-complex.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    складний контент —<br />
+                    зрозуміла комунікація
+                </div>
+            </div>
+            <div class="mhp-visual-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/mhp-visual.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    візуальна ясність<br />
+                    на кожній сторінці
+                </div>
+            </div>
+            <div class="part-image mhp-sm-image">
+                <Image src={projectImages["/src/assets/images/print/mhp-sm.jpg"]} alt="Project description image" />
+            </div>
+        </div>
+        <div class="project-part elio">
+            <div class="part-description-block">
+                <div class="part-title">простір із характером</div>
+                <div class="part-subtitle">ELIO HOME | 2021</div>
+                <div class="part-tags">
+                    редакційний дизайн<br />
+                    артдирекшн<br />
+                    верстка й типографіка<br />
+                    презентація продукту
+                </div>
+                <div class="part-description">Каталог меблів із лаконічною візуальною мовою. Архітектурна фотографія, вільний простір і виразна типографіка створюють баланс між інформацією про продукт і візуальною історією</div>
+            </div>
+            <div class="elio-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/elio.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    дизайн навколо<br />
+                    деталей
+                </div>
+            </div>
+            <div class="part-image elio-shema-sm-image">
+                <Image src={projectImages["/src/assets/images/print/elio-shema-sm.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image elio-shema-bg-image">
+                <Image src={projectImages["/src/assets/images/print/elio-shema-bg.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-image elio-colors-image">
+                <Image src={projectImages["/src/assets/images/print/elio-colors.jpg"]} alt="Project description image" />
+            </div>
+            <div class="elio-open-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/print/elio-open.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    де продукт<br />
+                    зустрічається з<br />
+                    редакційною естетикою
+                </div>
+            </div>
+        </div>
+        <div class="project-part slogan">
+            <div class="part-description-block">
+                <div class="part-title">різні формати —<br />єдиний підхід</div>
+            </div>
+        </div>
+    </div>
     <ProjectFooter title={footerTitle}, subtitle={footerSubtitle} description={footerDescription}/>
 </BaseLayout>
+
+<style>
+    .project-parts{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between; 
+        row-gap: 150px;
+        margin-bottom: 150px;
+        @media all and (max-width: 960px){
+            row-gap: 100px;
+            margin-bottom: 100px;
+        }
+        @media all and (max-width: 768px){
+            row-gap: 80px;
+            margin-bottom: 80px;
+        }
+        @media all and (max-width: 600px){
+            row-gap: 50px;
+            margin-bottom: 50px;
+        }
+    }
+    .part-description-block{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .part-title{
+        font-family: 'Science Gothic', sans-serif;
+        line-height: 1;
+        font-size: 3rem;
+        font-width: extra-condensed;
+        font-stretch: extra-condensed;
+        margin-bottom: 10px;
+        @media all and (max-width: 450px){
+            font-size: 2.5rem;
+        }
+    }
+    .part-subtitle{
+        font-family: 'Mulish', sans-serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+        text-transform: uppercase;
+    }
+    .part-description{
+        font-family: 'Mulish', sans-serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+        @media all and (max-width: 850px){
+            font-size: 1.4rem;
+        }
+    }
+    .part-image{
+        width: 100%;
+        border-radius: 25px;
+        overflow: hidden;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media all and (max-width: 850px){
+            border-radius: 20px;
+        }
+        @media all and (max-width: 600px){
+            border-radius: 10px;
+        }
+    }
+    .part-tags{
+        font-family: 'Mulish', sans-serif;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 1.2;
+        @media all and (max-width: 960px){
+            font-size: 14px;
+        }
+        @media all and (max-width: 768px){
+            font-size: 12px;
+        }
+        @media all and (max-width: 600px){
+            font-size: 10px;
+        }
+    }
+    .part-description-block > .part-tags{
+        margin: 40px 0 80px;
+        @media all and (max-width: 1050px){
+            margin: 40px 0 70px;
+        }
+        @media all and (max-width: 960px){
+            margin: 30px 0 50px;
+        }
+        @media all and (max-width: 768px){
+            margin: 20px 0 40px;
+        }
+        @media all and (max-width: 600px){
+            margin: 20px 0 30px;
+        }
+    }
+
+    .project-part{
+        display: grid;
+        grid-auto-rows: clamp(20px, 3.7vw, 50px);
+        grid-template-columns: repeat(32, minmax(0, 1fr));
+    }
+
+    .zeus{
+        .part-description-block{
+            grid-row: 16 / span 10;
+            grid-column: 3 / span 14;
+            align-self: end;
+            .part-description{
+                max-width: 450px;
+            }
+        }
+        .zeus-ceramica-image{
+            grid-row: 1 / span 14;
+            grid-column: 1 / span 10;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 437px;
+                aspect-ratio: 437 / 620;
+            }
+        }
+        .zeus-pasta-image{
+            grid-row: 9 / span 7;
+            grid-column: 12 / span 12;
+            align-self: start;
+            display: flex;
+            align-items: flex-end;
+            gap: 40px;
+            .part-image{
+                max-width: 219px;
+                aspect-ratio: 219 / 311;
+            }
+            .part-tags{
+                min-width: 115px;
+            }
+        }
+        .zeus-minestrone-image{
+            grid-row: 17 / span 10;
+            grid-column: 17 / span 7;
+            align-self: end;
+            padding-right: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 270px;
+                aspect-ratio: 270 / 384;
+            }
+        }
+        .zeus-panettone-image{
+            grid-row: 8 / span 10;
+            grid-column: span 9 / -1;
+            justify-self: end;
+            max-width: 355px;
+            aspect-ratio: 355 / 503;
+        }
+        .zeus-ricotta-image{
+            grid-row: 19 / span 7;
+            grid-column: span 6 / -4;
+            justify-self: end;
+            max-width: 238px;
+            aspect-ratio: 238 / 338;
+        }
+        & > .part-description{
+            grid-row: 2 / span 5;
+            grid-column: 14 / -1;
+            margin-top: 15px;
+            max-width: 550px;
+        }
+
+        @media all and (max-width: 1200px){
+            .part-description-block{
+                grid-row: 17 / span 11;
+                .part-description{
+                    max-width: 350px;
+                }
+            }
+            & > .part-description{
+                max-width: 420px;
+            }
+        }
+        @media all and (max-width: 960px){
+            .zeus-ceramica-image,
+            .zeus-pasta-image,
+            .zeus-minestrone-image{
+                gap: 30px;
+            }
+            .zeus-pasta-image{
+                align-self: end;
+                .part-tags{
+                    min-width: 100px;
+                }
+            }
+            .zeus-minestrone-image{
+                grid-row-start: 20;
+                padding: 0;
+            }
+            .zeus-ricotta-image{
+                grid-row-start: 22;
+                grid-column: span 6 / -3;
+            }
+            .part-description-block{
+                align-self: start;
+                .part-description{
+                    max-width: 290px;
+                }
+            }
+            & > .part-description{
+                max-width: 370px;
+                margin: 0;
+            }
+            .zeus-panettone-image{
+                grid-row-start: 9;
+            }
+        }
+        @media all and (max-width: 768px){
+            .part-description-block{
+                .part-description{
+                    max-width: 240px;
+                }
+            }
+            & > .part-description{
+                max-width: 320px;
+            }
+            .zeus-pasta-image{
+                .part-tags{
+                    min-width: 85px;
+                }
+            }
+        }
+        @media all and (max-width: 650px){
+            .zeus-ceramica-image,
+            .zeus-pasta-image,
+            .zeus-minestrone-image{
+                gap: 20px;
+            }
+            .part-description-block{
+                grid-column: 3 / span 16;
+                grid-row: 17 / span 14;
+                .part-description{
+                    max-width: 230px;
+                }
+            }
+        }
+        @media all and (max-width: 600px){
+            & > .part-description{
+                max-width: 250px;
+            }
+            .zeus-pasta-image{
+                flex-direction: column;
+                align-self: start;
+                grid-row: 8 / span 7;
+                grid-column: 15 / span 7;
+                .part-tags{
+                    min-width: 68px;
+                }
+            }
+            .part-description-block{
+                grid-column: 2 / span 15;
+                grid-row: 17 / span 12;
+                .part-description{
+                    max-width: 200px;
+                }
+            }
+        }
+        @media all and (max-width: 500px){
+            .part-description-block{
+                grid-column: 1 / span 16;
+                grid-row-start: 18;
+                .part-description{
+                    max-width: 200px;
+                }
+            }
+            & > .part-description{
+                grid-column-start: 13;
+            }
+            .zeus-minestrone-image{
+                .part-tags{
+                    min-width: 102px;
+                }
+            }
+        }
+        @media all and (max-width: 450px){
+            .zeus-pasta-image{
+                grid-column: 13 / span 8;
+                grid-row: 9 / span 8;
+            }
+            .zeus-panettone-image{
+                grid-row: 10 / span 7;
+                grid-column: span 10 / -1;
+            }
+            .zeus-ricotta-image{
+                grid-row: 14 / span 6;
+                grid-column: 3 / span 8;
+            }
+            .zeus-minestrone-image{
+                grid-row: 21 / span 10;
+                grid-column: span 8 / -5;
+            }
+            .part-description-block{
+                grid-row: 22 / span 12;
+                grid-column: 2 / span 21;
+            }
+        }
+        @media all and (max-width: 380px){
+            .zeus-ricotta-image{
+                grid-row: 12 / span 6;
+            }
+            .zeus-minestrone-image{
+                align-self: start;
+                align-items: flex-end;
+                grid-row: 19 / span 9;
+                grid-column: span 9 / -1;
+            }
+            .part-description-block{
+                grid-row: 19 / span 12;
+            }
+            .zeus-ceramica-image{
+                .part-tags{
+                    min-width: 100px;
+                }
+            }
+        }
+    }
+
+    .ingo{
+        .part-description-block{
+            grid-row: 3 / span 12;
+            grid-column: 22 / -1;
+            .part-description{
+                max-width: 380px;
+            }
+        }
+        .ingo-image{
+            grid-row: 1 / span 11;
+            grid-column: 1 / span 16;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 664px;
+                aspect-ratio: 664 / 441;
+            }
+        }
+        .ingo-stability-image{
+            grid-row: 12 / span 6;
+            grid-column: 3 / span 14;
+            margin-top: 30px;
+            display: flex;
+            align-items: flex-end;
+            gap: 40px;
+            .part-image{
+                max-width: 382px;
+                aspect-ratio: 382 / 269;
+            }
+            .part-tags{
+                min-width: 135px;
+            }
+        }
+        .ingo-medical-image{
+            grid-row: 11 / span 5;
+            grid-column: 13 / span 8;
+            max-width: 305px;
+            aspect-ratio: 305 / 214;
+            justify-self: center;
+        }
+
+        @media all and (max-width: 960px){
+            .ingo-image,
+            .ingo-stability-image{
+                gap: 30px;
+            }
+            .ingo-stability-image{
+                grid-column: 2 / span 15;
+                grid-row: 13 / span 6;
+                margin: 0;
+                .part-tags{
+                    min-width: 105px;
+                }
+            }
+            .part-description-block{
+                grid-row: 3 / span 16;
+            }
+        }
+        @media all and (max-width: 768px){
+            .ingo-stability-image{
+                .part-tags{
+                    min-width: 88px;
+                }
+            }
+        }
+        @media all and (max-width: 650px){
+            .ingo-image,
+            .ingo-stability-image{
+                gap: 20px;
+            }
+            .ingo-stability-image{
+                grid-column: 2 / span 16;
+            }
+            .part-description-block{
+                align-self: end;
+            }
+        }
+        @media all and (max-width: 600px){
+            .ingo-stability-image{
+                .part-tags{
+                    min-width: 75px;
+                }
+            }
+            .part-description-block{
+                align-self: start;
+            }
+        }
+        @media all and (max-width: 500px){
+            .ingo-stability-image{
+                grid-column: 1 / span 17;
+            }
+            .ingo-medical-image{
+                grid-row: 10 / span 5;
+                grid-column: 12 / span 9;
+            }
+        }
+        @media all and (max-width: 450px){
+            .ingo-stability-image{
+                flex-direction: column-reverse;
+                align-items: flex-start;
+                grid-column: 2 / span 12;
+                grid-row: 12 / span 9;
+            }
+            .ingo-medical-image{
+                grid-row: 9 / span 5;
+                grid-column: 10 / span 9;
+            }
+            .part-description-block{
+                grid-column-start: 20;
+            }
+        }
+        @media all and (max-width: 350px){
+            .ingo-medical-image{
+                grid-row: 10 / span 4;
+                grid-column: 8 / span 10;
+            }
+            .part-description-block{
+                grid-column-start: 19;
+            }
+        }
+    }
+    
+    .mhp{
+        .part-description-block{
+            grid-row: 3 / span 10;
+            grid-column: 5 / span 13;
+            .part-description{
+                max-width: 360px;
+            }
+        }
+        .mhp-image{
+            grid-row: 1 / span 9;
+            grid-column: 18 / -1;
+            justify-self: end;
+            max-width: 632px;
+            aspect-ratio: 632 / 422;
+        }
+        .mhp-complex-image{
+            grid-row: 15 / span 9;
+            grid-column: 1 / span 12;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 500px;
+                aspect-ratio: 500 / 334;
+            }
+        }
+        .mhp-visual-image{
+            grid-row: 15 / span 10;
+            grid-column: span 14 / -6;
+            justify-self: end;
+            align-self: end;
+            display: flex;
+            flex-direction: column-reverse;
+            gap: 40px;
+            .part-image{
+                max-width: 580px;
+                aspect-ratio: 580 / 387;
+            }
+            .part-tags{
+                min-width: 135px;
+            }
+        }
+        .mhp-sm-image{
+            grid-row: 11 / span 5;
+            grid-column: 22 / -3;
+            max-width: 380px;
+            aspect-ratio: 380 / 253;
+        }
+
+        @media all and (max-width: 1200px){
+            .part-description-block{
+                align-self: center;
+                .part-description{
+                    max-width: 280px;
+                }
+            }
+        }
+        @media all and (max-width: 960px){
+            .mhp-complex-image,
+            .mhp-visual-image{
+                gap: 30px;
+            }
+            .part-description-block{
+                grid-column: 3 / span 16;
+                grid-row: 3 / span 11;
+            }
+            .mhp-complex-image{
+                grid-row: 16 / span 8;
+            }
+            .mhp-image{
+                grid-column-start: 19;
+            }
+        }
+        @media all and (max-width: 650px){
+            .mhp-complex-image,
+            .mhp-visual-image{
+                gap: 20px;
+            }
+            .part-description-block{
+                grid-column: 2 / span 17;
+            }
+            .mhp-complex-image{
+                grid-column: 1 / span 13;
+                grid-row: 16 / span 9;
+            }
+            .mhp-visual-image{
+                grid-column: 16 / -4;
+            }
+            .mhp-sm-image{
+                grid-column: 22 / -2;
+            }
+        }
+        @media all and (max-width: 500px){
+            .part-description-block{
+                grid-row: 1 / span 12;
+                grid-column: 2 / span 20;
+                align-self: start;
+                .part-description{
+                    max-width: 200px;
+                }
+            }
+            .mhp-image{
+                grid-row-start: 3;
+            }
+        }
+        @media all and (max-width: 450px){
+            .part-description-block{
+                grid-column: 2 / span 22;
+                .part-description{
+                    max-width: 160px;
+                }
+            }
+        }
+    }
+
+    .elio{
+        .part-description-block{
+            grid-row: 3 / span 10;
+            grid-column: 19 / -1;
+            align-self: center;
+            .part-description{
+                max-width: 435px;
+            }
+        }
+        .elio-image{
+            grid-row: 1 / span 11;
+            grid-column: 3 / span 14;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 580px;
+                aspect-ratio: 580 / 435;
+            }
+        }
+        .elio-shema-sm-image{
+            grid-row: 12 / span 5;
+            grid-column: span 6 / 9;
+            justify-self: end;
+            max-width: 230px;
+            aspect-ratio: 1 / 1;
+        }
+        .elio-shema-bg-image{
+            grid-row: 11 / span 6;
+            grid-column: 10 / span 8;
+            margin-top: 15px;
+            max-width: 308px;
+            aspect-ratio: 1 / 1;
+        }
+        .elio-colors-image{
+            grid-row: 19 / span 5;
+            grid-column: 13 / span 6;
+            align-self: end;
+            max-width: 251px;
+            aspect-ratio: 1 / 1;
+        }
+        .elio-open-image{
+            grid-row: 14 / span 10;
+            grid-column: 21 / -1;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .part-image{
+                max-width: 500px;
+                aspect-ratio: 500 / 375;
+            }
+        }
+
+        @media all and (max-width: 960px){
+            .elio-image,
+            .elio-open-image{
+                gap: 30px;
+            }
+            .elio-open-image{
+                grid-row-start: 15;
+            }
+        }
+        @media all and (max-width: 650px){
+            .elio-image,
+            .elio-open-image{
+                gap: 20px;
+            }
+            .elio-image{
+                grid-column-start: 1;
+            }
+            .elio-shema-sm-image{
+                grid-column: 2 / span 7;
+            }
+            .elio-shema-bg-image{
+                grid-row-start: 14;
+                grid-column-start: 12;
+            }
+            .elio-colors-image{
+                grid-column: 4 / span 7;
+                grid-row: 20 / span 6;
+            }
+            .part-description-block{
+                grid-column-start: 17;
+            }
+        }
+        @media all and (max-width: 450px){
+            .elio-shema-sm-image{
+                grid-column: 2 / span 8;
+                grid-row-start: 11;
+            }
+            .elio-colors-image{
+                grid-row: 18 / span 5;
+            }
+            .part-description-block{
+                .part-description{
+                    margin-left: -50px;
+                }
+            }
+            .elio-open-image{
+                grid-row: 16 / span 8;
+            }
+        }
+        @media all and (max-width: 370px){
+            .elio-shema-sm-image{
+                grid-row-start: 10;
+            }
+            .elio-shema-bg-image{
+                grid-row-start: 13;
+                align-self: end;
+            }
+            .elio-colors-image{
+                grid-column: 3 / span 8;
+                grid-row: 16 / span 5;
+            }
+            .elio-image{
+                grid-column: 1 / span 13;
+            }
+            .part-description-block{
+                grid-column-start: 15;
+                grid-row-start: 2;
+                align-self: start;
+                .part-description{
+                    margin-left: -30px;
+                }
+            }
+            .elio-open-image{
+                grid-row: 15 / span 8;
+                align-self: end;
+                align-items: flex-end;
+                .part-tags{
+                    min-width: 115px;
+                }
+            }
+        }
+    }
+
+    .slogan{
+        .part-description-block{
+            grid-row: 1 / span 2;
+            grid-column: 3 / span 20;
+            @media all and (max-width: 960px) and (min-width: 768px){
+                align-self: center;
+            }
+            @media all and (max-width: 650px){
+                grid-row: 1 / span 3;
+                align-self: center;
+            }
+            @media all and (max-width: 500px){
+                grid-column-start: 2;
+            }
+            @media all and (max-width: 450px){
+                grid-row: 1 / span 2;
+                align-self: start;
+            }
+            @media all and (max-width: 400px){
+                grid-column-start: 1;
+            }
+        }
+    }
+</style>
+
+<script>
+    const string = document.querySelector(".project-footer-title");
+    string!.innerHTML = "редакційний<br />дизайн";
+</script>

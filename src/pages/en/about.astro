@@ -19,7 +19,7 @@ const textRight = ["type", "image", "motion"];
     description="Discover my creative approach, professional background, and perspective on building meaningful visual experiences."
     og={{
         title: "About Alex Martyniuk — Designer & Creative Thinker",
-        image: new URL("/images/about.jpg", Astro.url).href,
+        image: new URL("/images/about.jpg", Astro.site).href,
     }}
 >
     <PageHero media={video} slogan={slogan} textLeft={textLeft} textRight={textRight} />

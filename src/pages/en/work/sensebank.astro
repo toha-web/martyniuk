@@ -23,7 +23,7 @@ const achievementsImages = import.meta.glob<ImageMetadata>("/src/assets/images/s
     description="Exploring contemporary banking through visual design, expressive brand communication, and creative solutions that connect identity with digital and physical experiences."
     og={{
         title: "Sense Bank — Brand & Visual Communication | Alex Martyniuk",
-        image: new URL("/images/sense.jpg", Astro.url).href,
+        image: new URL("/images/sense.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>

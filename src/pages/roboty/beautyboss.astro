@@ -22,7 +22,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/boss/*
     description="Смілива айдентика б'юті-бренду, що кидає виклик традиційним канонам краси. Виразна типографіка, яскраві візуальні рішення та бунтарський характер, що підкреслює індивідуальність."
     og={{
         title: "Beauty Boss — Краса поза правилами | Алекс Мартинюк",
-        image: new URL("/images/boss.jpg", Astro.url).href,
+        image: new URL("/images/boss.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
@@ -471,8 +471,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/boss/*
             }
             .pattern-image{
                 grid-row: 10 / span 5;
-                grid-column: 10 / span 9;
-                transform: translateX(-10px);
+                grid-column: 9 / span 9;
             }
             .pattern-big-white-image{
                 grid-row: 15 / span 9;
@@ -527,7 +526,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/boss/*
                 aspect-ratio: 1 / 1;
             }
             .part-tags{
-                min-width: 50px;
+                min-width: 72px;
             }
         }
 
@@ -543,6 +542,18 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/boss/*
                 max-width: 350px;
                 margin-top: 0;
             }
+            .cards-image{
+                .part-tags{
+                    min-width: 65px;
+                }
+            }
+        }
+        @media all and (max-width: 768px){
+            .cards-image{
+                .part-tags{
+                    min-width: 55px;
+                }
+            }
         }
         @media all and (max-width: 650px){
             .clothes-image,
@@ -550,9 +561,11 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/boss/*
             .cards-image{
                 gap: 20px;
             }
+        }
+        @media all and (max-width: 600px){
             .cards-image{
                 .part-tags{
-                    min-width: 40px;
+                    min-width: 45px;
                 }
             }
         }

@@ -14,13 +14,13 @@ const { targetUrl, currentPage } = linkbuilder(currentLang, Astro.url.pathname);
 
 <header>
     <div class="container">
-        <a href={getRelativeLocaleUrl(currentLang)} class="title">
+        <a href={getRelativeLocaleUrl(currentLang)} class="title" aria-label={ui[currentLang]["logoLabel"]} >
             <p class="name">alex martyniuk</p>
             <p class="name name-mobile">alex mart</p>
             <p class="role">senior brand & visual designer</p>
         </a>
         <div class="logo">
-            <a href={getRelativeLocaleUrl(currentLang)}>
+            <a href={getRelativeLocaleUrl(currentLang)} aria-label={ui[currentLang]["logoLabel"]} >
                 <Logo />
             </a>
         </div>
@@ -112,8 +112,11 @@ const { targetUrl, currentPage } = linkbuilder(currentLang, Astro.url.pathname);
             width: 100%;
             max-width: 1360px;
             aspect-ratio: 1360 / 40;
-            background-color: black;
+            background-color: rgba(0, 0, 0, 0.91);
             clip-path: url("/src/assets/menuClip.svg#menuClip");
+            @media all and (max-width: 960px){
+                background-color: rgba(0, 0, 0, 0.85);
+            }
         }
     }
     .container{

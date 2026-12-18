@@ -22,7 +22,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/boss/*
     description="A bold beauty brand identity challenging conventional aesthetics. Expressive typography, striking visuals, and a rebellious creative direction that celebrates individuality."
     og={{
         title: "Beauty Boss — Beauty Beyond the Rules | Alex Martyniuk",
-        image: new URL("/images/boss.jpg", Astro.url).href,
+        image: new URL("/images/boss.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>

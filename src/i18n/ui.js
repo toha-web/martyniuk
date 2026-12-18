@@ -8,6 +8,7 @@ export const ui = {
 		"footer.call": "давайте поговоримо",
 		"projectFooter.works": "усі проєкти",
 		"projectFooter.next": "наступний",
+		"logoLabel": "На головну сторінку",
 	},
 	en: {
 		"nav.about": "about",
@@ -18,5 +19,6 @@ export const ui = {
 		"footer.call": "let’s talk",
 		"projectFooter.works": "all projects",
 		"projectFooter.next": "next project",
+		"logoLabel": "Go to homepage",
 	},
 };

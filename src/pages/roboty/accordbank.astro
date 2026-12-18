@@ -22,7 +22,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
     description="Розвиток візуальної айдентики Акордбанку: від бренд-комунікацій і рекламних кампаній до цифрового дизайну, поліграфії та оформлення просторів."
     og={{
         title: "Акордбанк — Айдентика та візуальна система | Алекс Мартинюк",
-        image: new URL("/images/accord.jpg", Astro.url).href,
+        image: new URL("/images/accord.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>

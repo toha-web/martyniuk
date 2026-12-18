@@ -22,7 +22,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/accord
     description="An evolving visual identity for Accordbank, connecting brand communication, campaigns, digital design, print, and branded environments."
     og={{
         title: "Accordbank — Brand & Visual System | Alex Martyniuk",
-        image: new URL("/images/accord.jpg", Astro.url).href,
+        image: new URL("/images/accord.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>

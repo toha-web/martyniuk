@@ -22,9 +22,783 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/displa
     description="Concept-driven retail displays and branded environments combining creative direction, spatial design, and 3D visualization."
     og={{
         title: "Built to Be Seen — Retail Display Design | Alex Martyniuk",
-        image: new URL("/images/displays.jpg", Astro.url).href,
+        image: new URL("/images/displays.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
+    <div class="project-parts">
+        <div class="project-part zoleo">
+            <div class="part-description-block">
+                <div class="part-title">ZOLEO</div>
+                <div class="part-subtitle">connection beyond the grid</div>
+                <div class="part-tags">
+                    retail concept design<br />
+                    spatial design<br />
+                    3D visualization
+                </div>
+                <div class="part-description">I translating the idea of connection beyond conventional networks into a layered display structure inspired by remote terrain. The relief-like construction frames the device as something built for places where ordinary communication disappears</div>
+            </div>
+            <div class="zoleo_1-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/displays/zoleo-1.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    built for where<br />
+                    signal ends
+                </div>
+            </div>
+            <div class="part-description">A selection of retail displays created for different brands and product categories. Each concept translates a key product or brand idea into form, structure and spatial composition — turning a point of sale into a small physical story</div>
+            <div class="part-image zoleo_2-image">
+                <Image src={projectImages["/src/assets/images/displays/zoleo-2.jpg"]} alt="Project description image" />
+            </div>
+        </div>
+        <div class="project-part borjomi">
+            <div class="part-description-block">
+                <div class="part-title">BORJOMI</div>
+                <div class="part-subtitle">shaped by the mountains</div>
+                <div class="part-tags">
+                    retail concept design<br />
+                    spatial design<br />
+                    3D visualization
+                </div>
+            </div>
+            <div class="borjomi_1-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/displays/borjomi-1.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    origin<br />
+                    becomes<br />
+                    structure
+                </div>
+            </div>
+            <div class="part-image borjomi_2-image">
+                <Image src={projectImages["/src/assets/images/displays/borjomi-2.jpg"]} alt="Project description image" />
+            </div>
+            <div class="part-description">A tiered display inspired by mountain terrain, translating the brand’s natural origin into a layered spatial composition</div>
+        </div>
+        <div class="project-part millenium">
+            <div class="part-description-block">
+                <div class="part-title">MILLENNIUM</div>
+                <div class="part-subtitle">a burst of fruit</div>
+                <div class="part-tags">
+                    retail concept design<br />
+                    spatial design<br />
+                    3D visualization
+                </div>
+                <div class="part-description">A vivid composition built around the product’s mix of chocolate, fruit and nuts. Oversized ingredients surround the display, turning flavour into a bold visual experience</div>
+            </div>
+            <div class="part-image millenium_1-image">
+                <Image src={projectImages["/src/assets/images/displays/millenium-1.jpg"]} alt="Project description image" />
+            </div>
+            <div class="millenium_2-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/displays/millenium-2.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    flavour<br />
+                    made<br />
+                    visible
+                </div>
+            </div>
+            <div class="part-image millenium_3-image">
+                <Image src={projectImages["/src/assets/images/displays/millenium-3.jpg"]} alt="Project description image" />
+            </div>
+        </div>
+        <div class="project-part lubimov">
+            <div class="part-description-block">
+                <div class="part-title">LUBIMOV</div>
+                <div class="part-subtitle">love in motion</div>
+                <div class="part-tags">
+                    retail concept design<br />
+                    spatial design<br />
+                    3D visualization
+                </div>
+                <div class="part-description">A romantic retail installation built around the idea of love as an experience — light, emotional and slightly unexpected. The flying heart turns the product display into a small visual story</div>
+            </div>
+            <div class="part-image lubimov_1-image">
+                <Image src={projectImages["/src/assets/images/displays/lubimov-1.jpg"]} alt="Project description image" />
+            </div>
+            <div class="lubimov_2-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/displays/lubimov-2.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    made<br />
+                    to feel
+                </div>
+            </div>
+        </div>
+        <div class="project-part petit">
+            <div class="part-description-block">
+                <div class="part-title">LE PETIT MARSEILLAIS</div>
+                <div class="part-subtitle">a little piece of the Mediterranean</div>
+                <div class="part-tags">
+                    retail concept design<br />
+                    spatial design<br />
+                    3D visualization
+                </div>
+            </div>
+            <div class="part-image petit_1-image">
+                <Image src={projectImages["/src/assets/images/displays/petit-1.jpg"]} alt="Project description image" />
+            </div>
+            <div class="petit_2-image">
+                <div class="part-image">
+                    <Image src={projectImages["/src/assets/images/displays/petit-2.jpg"]} alt="Project description image" />
+                </div>
+                <div class="part-tags">
+                    the brand<br />
+                    becomes<br />
+                    a place
+                </div>
+            </div>
+            <div class="part-description">A display imagined as a small French courtyard by the sea — combining architecture, greenery and product into an inviting Mediterranean scene</div>
+        </div>
+        <div class="project-part slogan">
+            <div class="part-description-block">
+                <div class="part-title">from brand idea<br />to physical experience</div>
+            </div>
+        </div>
+    </div>
     <ProjectFooter title={footerTitle}, subtitle={footerSubtitle} description={footerDescription}/>
 </BaseLayout>
+
+<style>
+    .project-parts{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between; 
+        row-gap: 150px;
+        margin-bottom: 150px;
+        @media all and (max-width: 960px){
+            row-gap: 100px;
+            margin-bottom: 100px;
+        }
+        @media all and (max-width: 768px){
+            row-gap: 80px;
+            margin-bottom: 80px;
+        }
+        @media all and (max-width: 600px){
+            row-gap: 50px;
+            margin-bottom: 50px;
+        }
+    }
+    .part-description-block{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .part-title{
+        font-family: 'Science Gothic', sans-serif;
+        line-height: 1;
+        font-size: 3rem;
+        font-width: extra-condensed;
+        font-stretch: extra-condensed;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        @media all and (max-width: 450px){
+            font-size: 2.5rem;
+        }
+    }
+    .part-subtitle{
+        font-family: 'Mulish', sans-serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+    }
+    .part-description{
+        font-family: 'Mulish', sans-serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+        @media all and (max-width: 850px){
+            font-size: 1.4rem;
+        }
+    }
+    .part-image{
+        width: 100%;
+        border-radius: 25px;
+        overflow: hidden;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media all and (max-width: 850px){
+            border-radius: 20px;
+        }
+        @media all and (max-width: 600px){
+            border-radius: 10px;
+        }
+    }
+    .part-tags{
+        font-family: 'Mulish', sans-serif;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 1.2;
+        @media all and (max-width: 960px){
+            font-size: 14px;
+        }
+        @media all and (max-width: 768px){
+            font-size: 12px;
+        }
+        @media all and (max-width: 600px){
+            font-size: 10px;
+        }
+    }
+    .part-description-block > .part-tags{
+        margin: 40px 0 80px;
+        @media all and (max-width: 1050px){
+            margin: 40px 0 70px;
+        }
+        @media all and (max-width: 960px){
+            margin: 30px 0 50px;
+        }
+        @media all and (max-width: 768px){
+            margin: 20px 0 40px;
+        }
+        @media all and (max-width: 600px){
+            margin: 20px 0 30px;
+        }
+    }
+
+    .project-part{
+        display: grid;
+        grid-auto-rows: clamp(20px, 3.7vw, 50px);
+        grid-template-columns: repeat(33, minmax(0, 1fr));
+    }
+
+    .zoleo{
+        .zoleo_1-image{
+            grid-row: 1 / span 9;
+            grid-column: 15 / span 16;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 40px;
+            .part-image{
+                max-width: 664px;
+                aspect-ratio: 664 / 335;
+            }
+        }
+        & > .part-description{
+            grid-row: 3 / span 5;
+            grid-column: 3 / span 10;
+            align-self: center;
+        }
+        .zoleo_2-image{
+            grid-row: 9 / span 11;
+            grid-column: 4 / 15;
+            max-width: 464px;
+            aspect-ratio: 464 / 593;
+        }
+        .part-description-block{
+            grid-row: 11 / span 9;
+            grid-column: 18 / span 13;
+            align-self: end;
+        }
+
+        @media all and (max-width: 960px){
+            .zoleo_1-image{
+                gap: 30px;
+            }
+            & > .part-description{
+                grid-column: 3 / span 11;
+            }
+            .zoleo_2-image{
+                grid-row: 10 / span 11;
+            }
+            .part-description-block{
+                grid-row: 11 / span 10;
+            }
+        }
+        @media all and (max-width: 768px){
+            .part-description-block{
+                grid-row: 11 / span 12;
+            }
+        }
+        @media all and (max-width: 650px){
+            .zoleo_1-image{
+                gap: 20px;
+            }
+            .zoleo_2-image{
+                grid-row: 12 / span 11;
+            }
+        }
+        @media all and (max-width: 600px){
+            .zoleo_1-image{
+                grid-column: 16 / -2;
+            }
+        }
+        @media all and (max-width: 500px){
+            .part-description-block{
+                grid-column: 18 / -2;
+            }
+        }
+        @media all and (max-width: 450px){
+            & > .part-description{
+                grid-column: 2 / span 13;
+            }
+            .zoleo_2-image{
+                grid-column: 3 / 16;
+            }
+            .part-description-block{
+                grid-row: 10 / span 13;
+            }
+        }
+        @media all and (max-width: 400px){
+            & > .part-description{
+                grid-column: 2 / span 14;
+            }
+            .zoleo_1-image{
+                grid-column: 17 / -1;
+            }
+            .zoleo_2-image{
+                grid-row: 12 / span 9;
+            }
+            .part-description-block{
+                grid-column: 18 / -1;
+                grid-row: 8 / span 14;
+            }
+        }
+    }
+
+    .borjomi{
+        .part-description-block{
+            grid-row: 2 / span 4;
+            grid-column: 3 / span 14;
+            align-self: end;
+            .part-tags{
+                margin-bottom: 0;
+            }
+        }
+        .borjomi_1-image{
+            grid-row: 1 / span 9;
+            grid-column: 18 / -1;
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            .part-image{
+                max-width: 407px;
+                aspect-ratio: 407 / 416;
+            }
+            .part-tags{
+                min-width: 70px;
+            }
+        }
+        .borjomi_2-image{
+            grid-row: 6 / span 10;
+            grid-column: 1 / span 16;
+            margin-top: 25px;
+            max-width: 673px;
+            aspect-ratio: 673 / 482;
+        }
+        & > .part-description{
+            grid-row: 12 / span 4;
+            grid-column: 20 / span 10;
+        }
+
+        @media all and (max-width: 960px){
+            .borjomi_1-image{
+                gap: 30px;
+            }
+            .borjomi_2-image{
+                grid-row: 8 / span 9;
+                margin: 0;
+            }
+            .part-description-block{
+                grid-row: 2 / span 5;
+            }
+        }
+        @media all and (max-width: 650px){
+            .borjomi_1-image{
+                gap: 20px;
+                .part-tags{
+                    min-width: 50px;
+                }
+            }
+        }
+        @media all and (max-width: 450px){
+            .borjomi_1-image{
+                flex-direction: column;
+                align-items: flex-end;
+                grid-column: span 12 / -1;
+                grid-row: 1 / span 11;
+                .part-tags{
+                    min-width: 41px;
+                }
+            }
+            .part-description-block{
+                grid-column: 3 / span 18;
+            }
+            & > .part-description{
+                grid-column: 19 / -1;
+                grid-row: 11 / span 4;
+                align-self: end;
+            }
+            .borjomi_2-image{
+                grid-row: 8 / span 7;
+            }
+        }
+    }
+
+    .millenium{
+        .part-description-block{
+            grid-row: 5 / span 12;
+            grid-column: 3 / span 8;
+        }
+        .millenium_1-image{
+            grid-row: 1 / span 10;
+            grid-column: 15 / -2;
+            max-width: 763px;
+            aspect-ratio: 763 / 506;
+        }
+        .millenium_2-image{
+            grid-row: 12 / span 8;
+            grid-column: 12 / span 14;
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            .part-image{
+                max-width: 463px;
+                aspect-ratio: 463 / 362;
+            }
+            .part-tags{
+                min-width: 55px;
+            }
+        }
+        .millenium_3-image{
+            grid-row: 15 / span 6;
+            grid-column: 24 / span 4;
+            max-width: 165px;
+            aspect-ratio: 165 / 296;
+            translate: 15px 0;
+        }
+
+        @media all and (max-width: 960px){
+            .millenium_2-image{
+                gap: 30px;
+            }
+            .millenium_3-image{
+                grid-column: 25 / span 5;
+                translate: 0;
+                grid-row: 15 / span 7;
+            }
+        }
+        @media all and (max-width: 768px){
+            .part-description-block{
+                grid-column: 2 / span 9;
+            }
+        }
+        @media all and (max-width: 650px){
+            .millenium_2-image{
+                gap: 20px;
+                .part-tags{
+                    min-width: 40px;
+                }
+            }
+            .part-description-block{
+                grid-column: 2 / span 12;
+                .part-description{
+                    max-width: 160px;
+                }
+            }
+        }
+        @media all and (max-width: 600px){
+            .part-description-block{
+                .part-description{
+                    max-width: 130px;
+                }
+            }
+        }
+        @media all and (max-width: 500px){
+            .part-description-block{
+                grid-row: 2 / span 12;
+                align-self: end;
+                .part-description{
+                    max-width: none;
+                }
+            }
+            .millenium_2-image{
+                grid-row: 15 / span 7;
+                grid-column: 7 / span 16;
+                .part-tags{
+                    min-width: 35px;
+                }
+            }
+            .millenium_3-image{
+                grid-column: 25 / span 7;
+                grid-row: 11 / span 9;
+            }
+        }
+        @media all and (max-width: 450px){
+            .millenium_2-image{
+                grid-row: 15 / span 6;
+            }
+        }
+        @media all and (max-width: 400px){
+            .millenium_2-image{
+                grid-row: 14 / span 5;
+                grid-column: 5 / span 18;
+                align-self: end;
+            }
+            .millenium_3-image{
+                grid-row: 9 / span 7;
+            }
+            .part-description-block{
+                grid-row: 2 / span 10;
+                grid-column: 2 / span 20;
+            }
+        }
+    }
+
+    .lubimov{
+        .part-description-block{
+            grid-row: 1 / span 10;
+            grid-column: 21 / -1;
+            margin-top: 35px;
+            .part-description{
+                max-width: 400px;
+            }
+        }
+        .lubimov_1-image{
+            grid-row: 1 / span 10;
+            grid-column: 1 / span 18;
+            max-width: 712px;
+            aspect-ratio: 712 / 480;
+        }
+        .lubimov_2-image{
+            grid-row: 11 / span 6;
+            grid-column: 9 / span 16;
+            margin-top: 10px;
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: flex-start;
+            gap: 40px;
+            .part-image{
+                max-width: 502px;
+                aspect-ratio: 502 / 280;
+            }
+            .part-tags{
+                min-width: 50px;
+            }
+        }
+
+        @media all and (max-width: 1200px){
+            .part-description-block{
+                .part-description{
+                    max-width: 300px;
+                }
+            }
+            .lubimov_2-image{
+                grid-row: 12 / span 6;
+                align-self: end;
+            }
+        }
+        @media all and (max-width: 960px){
+            .lubimov_2-image{
+                gap: 30px;
+                .part-tags{
+                    min-width: 40px;
+                }
+            }
+            .part-description-block{
+                margin: 0;
+                grid-row: 1 / span 11;
+                align-self: end;
+                padding-bottom: 10px;
+            }
+        }
+        @media all and (max-width: 650px){
+            .lubimov_2-image{
+                gap: 20px;
+                grid-column: 8 / span 17;
+                grid-row: 13 / span 7;
+                .part-tags{
+                    min-width: 35px;
+                }
+            }
+            .part-description-block{
+                grid-row: 1 / span 12;
+                padding: 0;
+            }
+        }
+        @media all and (max-width: 450px){
+            .lubimov_2-image{
+                grid-column: 6 / span 20;
+                grid-row: 14 / span 6;
+                .part-tags{
+                    min-width: 30px;
+                }
+            }
+        }
+        @media all and (max-width: 400px){
+            .lubimov_2-image{
+                grid-column: 6 / span 25;
+            }
+            .part-description-block{
+                grid-row: 2 / span 10;
+                align-self: start;
+                .part-description{
+                    margin-left: -60px;
+                }
+            }
+        }
+        @media all and (max-width: 360px){
+            .lubimov_2-image{
+                grid-row-start: 13;
+            }
+        }
+    }
+
+    .petit{
+        .part-description-block{
+            grid-row: 2 / span 4;
+            grid-column: 3 / span 13;
+            margin-top: 20px;
+        }
+        .petit_1-image{
+            grid-row: 1 / span 8;
+            grid-column: span 16 / -3;
+            justify-self: end;
+            max-width: 637px;
+            aspect-ratio: 637 / 355;
+        }
+        .petit_2-image{
+            grid-row: 6 / span 7;
+            grid-column: span 10 / 15;
+            justify-self: end;
+            align-self: start;
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: flex-end;
+            gap: 40px;
+            .part-image{
+                max-width: 252px;
+                aspect-ratio: 252 / 355;
+            }
+            .part-tags{
+                min-width: 75px;
+            }
+        }
+        & > .part-description{
+            grid-row: 9 / span 3;
+            grid-column: 18 / span 10;
+            margin-top: 35px;
+        }
+
+        @media all and (max-width: 960px){
+            .petit_2-image{
+                grid-row: 7 / span 7;
+                align-self: end;
+                gap: 30px;
+                .part-tags{
+                    min-width: 62px;
+                }
+            }
+            .petit_1-image{
+                grid-column: 17 / -2;
+            }
+            .part-description-block{
+                grid-column: 2 / span 16;
+            }
+            & > .part-description{
+                margin: 0;
+                grid-row: 10 / span 3;
+                grid-column: 18 / -1;
+                max-width: 270px;
+            }
+        }
+        @media all and (max-width: 768px){
+            .petit_2-image{
+                grid-column: 4 / span 11;
+                .part-tags{
+                    min-width: 53px;
+                }
+            }
+        }
+        @media all and (max-width: 650px){
+            .petit_2-image{
+                gap: 20px;
+            }
+            .petit_1-image{
+                grid-column: 18 / -1;
+            }
+            .part-description-block{
+                grid-row: 1 / span 5;
+                margin: 0;
+            }
+        }
+        @media all and (max-width: 600px){
+            .petit_2-image{
+                grid-column: 4 / span 12;
+                .part-tags{
+                    min-width: 45px;
+                }
+            }
+            & > .part-description{
+                max-width: 230px;
+            }
+        }
+        @media all and (max-width: 500px){
+            .petit_1-image{
+                translate: 5px 0;
+            }
+            .petit_2-image{
+                grid-column: 4 / span 13;
+            }
+        }
+        @media all and (max-width: 450px){
+            .petit_1-image{
+                translate: 0;
+                grid-row: 3 / span 6;
+                grid-column: 15 / -1;
+                max-width: 200px;
+            }
+            .part-description-block{
+                grid-column: 2 / span 20;
+                .part-subtitle{
+                    max-width: 160px;
+                }
+            }
+            & > .part-description{
+                grid-column: 19 / -2;
+            }
+            .petit_2-image{
+                flex-direction: row;
+                grid-row: 9 / span 7;
+                grid-column: 4 / span 14;
+            }
+        }
+        @media all and (max-width: 390px){
+            & > .part-description{
+                grid-column: 17 / -1;
+                align-self: end;
+            }
+            .petit_2-image{
+                grid-column: 3 / span 16;
+            }
+        }
+    }
+
+    .slogan{
+        .part-description-block{
+            grid-row: 1 / span 2;
+            grid-column: 10 / -4;
+            justify-self: end;
+            .part-title{
+                text-transform: none;
+            }
+        }
+        @media all and (max-width: 650px){
+            .part-description-block{
+                grid-column: 10 / -2;
+                align-self: center;
+            }
+        }
+        @media all and (max-width: 450px){
+            .part-description-block{
+                grid-column: 10 / -2;
+                align-self: start;
+            }
+        }
+    }
+</style>

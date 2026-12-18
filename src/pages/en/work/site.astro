@@ -22,7 +22,7 @@ const projectImages = import.meta.glob<ImageMetadata>("/src/assets/images/site/*
     description="A modern banking website redesign focused on UI/UX, clear product presentation, responsive layouts, and SEO-oriented page structure."
     og={{
         title: "Accordbank — Banking Made Clear | Alex Martyniuk",
-        image: new URL("/images/site.jpg", Astro.url).href,
+        image: new URL("/images/site.jpg", Astro.site).href,
     }}
 >
     <ProjectHero media={heroImage} title={heroTitle} date={heroDate} description={heroDescription}/>
